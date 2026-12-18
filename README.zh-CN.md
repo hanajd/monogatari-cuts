@@ -6,11 +6,25 @@
 
 [Agent 入口](SKILL.md)　[剪辑手册](references/direction.md)　[分镜格式](references/format.md)　[镜长与字数](references/measurements.md)　[切片目录](assets/clips)　[静帧索引](references/stills.tsv)
 
-| 多列与阶梯 | 单字与词条 | 文字构成图形 |
-|:---:|:---:|:---:|
-| [![原图 0052](assets/stills/0052.png)](assets/stills/0052.png) | [![原图 0221](assets/stills/0221.png)](assets/stills/0221.png) | [![原图 0266](assets/stills/0266.png)](assets/stills/0266.png) |
+## 《化物语》原版快剪预览
 
-*上图均为《化物语》原始参考静帧。对应编号可在索引中查到原图来源。*
+以下动图保留了原片的剪辑节奏。用这个 Skill，可以把自己的文字排进同一组切点。点击动图放大，点击话数查看原始切片。
+
+| 横竖换排 | 长段与短句 | 两帧字形特写 |
+|:---:|:---:|:---:|
+| [![红白字卡在横排与竖排间交替](assets/previews/columns.gif)](assets/previews/columns.gif) | [![六行长文切入短句，最后铺开八行文字](assets/previews/density.gif)](assets/previews/density.gif) | [![两帧汉字特写把「次回」变成「最終回」](assets/previews/close-up.gif)](assets/previews/close-up.gif) |
+| [第 13 话](assets/clips/EP13.mp4) · 5.84 秒 | [第 6 话](assets/clips/EP06.mp4) · 3.21 秒 | [第 14 话](assets/clips/EP14.mp4) · 1.50 秒 |
+
+<details>
+<summary>第 9 话 · 单字连切 · 2.79 秒（含快速闪烁，展开观看）</summary>
+
+[![六张单字卡在画面中央交替出现](assets/previews/burst.gif)](assets/previews/burst.gif)
+
+[第 9 话原始切片](assets/clips/EP09.mp4) · 注意画面中央。一秒内切过六张单字卡，最后一句停留 19 帧。
+
+</details>
+
+> 用 $monogatari-cuts 按第 13 话开头七镜的节奏排我的文案。横竖交替，第一张停 42 帧，逐步加快到第七张的 12 帧。保持无字幕。
 
 ## 接入 Agent
 
@@ -61,6 +75,12 @@ python scripts/cut.py plan.json -o out/film
 旧命令中的 `--no-burn` 仍等同于 `--subtitles srt`。要恢复旧版默认的烧录效果，请加 `--subtitles burn`。无字镜始终不显示字幕。
 
 ## 查看原始素材
+
+| 多列与阶梯 | 单字与词条 | 文字构成图形 |
+|:---:|:---:|:---:|
+| [![原图 0052](assets/stills/0052.png)](assets/stills/0052.png) | [![原图 0221](assets/stills/0221.png)](assets/stills/0221.png) | [![原图 0266](assets/stills/0266.png)](assets/stills/0266.png) |
+
+*上图均为《化物语》原始参考静帧。对应编号可在索引中查到原图来源。*
 
 - [16 段切片](references/clips.tsv)共 5,907 帧。逐镜表有 477 个参考区间。EP01 和 EP15m 含动作，自动检测的边界可能有偏差。EP03 至 EP13 共享切点，句长和画面密度随内容变化。
 - [14 张原始 PNG](assets/stills)覆盖 11 种字卡构图，其中 0001 至 0004 可连看逐字改写。[完整索引](references/stills.tsv)共 176 张，含 152 张字卡和 24 张对照图。静帧编号独立于切片镜号。

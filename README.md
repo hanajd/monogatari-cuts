@@ -6,11 +6,25 @@ Turn a short passage into a rapid opening sequence, a single title card, or a wo
 
 [Agent instructions](SKILL.md) · [Editing guide](references/direction.md) · [Shot format](references/format.md) · [Timing notes](references/measurements.md) · [Clips](assets/clips) · [Still index](references/stills.tsv)
 
-| Staggered columns | Single character | Type as a shape |
-|:---:|:---:|:---:|
-| [![Still 0052](assets/stills/0052.png)](assets/stills/0052.png) | [![Still 0221](assets/stills/0221.png)](assets/stills/0221.png) | [![Still 0266](assets/stills/0266.png)](assets/stills/0266.png) |
+## Original cuts from *Bakemonogatari*
 
-*Original reference frames from Bakemonogatari. The still index links each number to its source.*
+These loops show the anime’s original editing rhythm. Use the skill to set your own words to the same cuts. Select a GIF for a larger view or an episode number for the source clip.
+
+| Horizontal to vertical | Paragraphs to short lines | Two-frame close-up |
+|:---:|:---:|:---:|
+| [![Red and white cards alternate between rows and columns](assets/previews/columns.gif)](assets/previews/columns.gif) | [![Six lines give way to a short phrase, then eight lines](assets/previews/density.gif)](assets/previews/density.gif) | [![Two close-ups of a kanji turn the next episode card into the finale](assets/previews/close-up.gif)](assets/previews/close-up.gif) |
+| [EP13](assets/clips/EP13.mp4) · 5.84 s | [EP06](assets/clips/EP06.mp4) · 3.21 s | [EP14](assets/clips/EP14.mp4) · 1.50 s |
+
+<details>
+<summary>EP09 · Single-character cuts · 2.79 s (rapid flashing)</summary>
+
+[![Six single-character cards alternate at the same position](assets/previews/burst.gif)](assets/previews/burst.gif)
+
+[EP09 source clip](assets/clips/EP09.mp4) · Watch the center of the frame. Six cards pass in one second, then the last sentence holds for 19 frames.
+
+</details>
+
+> Use $monogatari-cuts to set my text to the first seven shots of EP13. Alternate rows and columns. Hold the first card for 42 frames and work down to 12 frames by the seventh. Leave subtitles off.
 
 ## Install the skill
 
@@ -61,6 +75,12 @@ The default render adds no subtitles and writes no SRT. Even when an existing sh
 The legacy `--no-burn` option still means `--subtitles srt`. To reproduce the previous default, add `--subtitles burn`. Wordless shots always stay clear.
 
 ## Browse the reference library
+
+| Staggered columns | Single character | Type as a shape |
+|:---:|:---:|:---:|
+| [![Still 0052](assets/stills/0052.png)](assets/stills/0052.png) | [![Still 0221](assets/stills/0221.png)](assets/stills/0221.png) | [![Still 0266](assets/stills/0266.png)](assets/stills/0266.png) |
+
+*Original reference frames from Bakemonogatari. The still index links each number to its source.*
 
 - [16 clips](references/clips.tsv) cover 5,907 frames in 477 indexed intervals. Boundaries in EP01 and EP15m are approximate where the action continues across frames. EP03 through EP13 share a cut pattern while sentence lengths and text density vary.
 - [14 original PNGs](assets/stills) cover 11 layouts. View 0001 through 0004 in order to see a phrase change character by character. The [full index](references/stills.tsv) lists 152 cards and 24 comparison images. Still numbers are independent of shot numbers.
