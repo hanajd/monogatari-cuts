@@ -2,11 +2,19 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
+## Original cuts from *Bakemonogatari*
+
+**EP09 · Quick-cut preview** · 17 cards in 5.17 seconds · Rapid flashing
+
+![Horizontal and vertical lines accelerate into six single-character cuts in one second](assets/previews/quick-cut.gif)
+
+[Open GIF](https://raw.githubusercontent.com/hanajd/monogatari-cuts/main/assets/previews/quick-cut.gif) · [Full 25-card opening · 15 s](https://raw.githubusercontent.com/hanajd/monogatari-cuts/main/assets/previews/ep09-full.gif) · [Single-character burst](https://raw.githubusercontent.com/hanajd/monogatari-cuts/main/assets/previews/burst.gif) · [Source MP4](assets/clips/EP09.mp4)
+
 Turn a short passage into a rapid opening sequence, a single title card, or a wordless animated interlude. This Agent Skill uses timing and typography studies from *Bakemonogatari*. By default, only the lettering you design appears on screen. Optional Chinese subtitles follow each card down to the frame.
 
 [Agent instructions](SKILL.md) · [Editing guide](references/direction.md) · [Shot format](references/format.md) · [Timing notes](references/measurements.md) · [Clips](assets/clips) · [Still index](references/stills.tsv)
 
-## Original cuts from *Bakemonogatari*
+## Three more cuts from *Bakemonogatari*
 
 These loops show the anime’s original editing rhythm. Use the skill to set your own words to the same cuts. Select a GIF for a larger view or an episode number for the source clip.
 
@@ -14,15 +22,6 @@ These loops show the anime’s original editing rhythm. Use the skill to set you
 |:---:|:---:|:---:|
 | [![Red and white cards alternate between rows and columns](assets/previews/columns.gif)](assets/previews/columns.gif) | [![Six lines give way to a short phrase, then eight lines](assets/previews/density.gif)](assets/previews/density.gif) | [![Two close-ups of a kanji turn the next episode card into the finale](assets/previews/close-up.gif)](assets/previews/close-up.gif) |
 | [EP13](assets/clips/EP13.mp4) · 5.84 s | [EP06](assets/clips/EP06.mp4) · 3.21 s | [EP14](assets/clips/EP14.mp4) · 1.50 s |
-
-<details>
-<summary>EP09 · Single-character cuts · 2.79 s (rapid flashing)</summary>
-
-[![Six single-character cards alternate at the same position](assets/previews/burst.gif)](assets/previews/burst.gif)
-
-[EP09 source clip](assets/clips/EP09.mp4) · Watch the center of the frame. Six cards pass in one second, then the last sentence holds for 19 frames.
-
-</details>
 
 > Use $monogatari-cuts to set my text to the first seven shots of EP13. Alternate rows and columns. Hold the first card for 42 frames and work down to 12 frames by the seventh. Leave subtitles off.
 

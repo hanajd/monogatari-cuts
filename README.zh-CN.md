@@ -2,11 +2,19 @@
 
 [English](README.md) · **简体中文**
 
+## 《化物语》原版快剪预览
+
+**第 9 话** · 5.17 秒，17 张文字卡 · 含快速闪烁
+
+![横竖换排逐渐加快，两个大字在中央交替闪过，一秒六张](assets/previews/quick-cut.gif)
+
+[直接看 GIF](https://raw.githubusercontent.com/hanajd/monogatari-cuts/main/assets/previews/quick-cut.gif) · [完整 25 镜开场 · 15 秒](https://raw.githubusercontent.com/hanajd/monogatari-cuts/main/assets/previews/ep09-full.gif) · [单字连切](https://raw.githubusercontent.com/hanajd/monogatari-cuts/main/assets/previews/burst.gif) · [原片 MP4](assets/clips/EP09.mp4)
+
 给能读 `SKILL.md`、执行本地命令的 Agent。输入一个主题或一段文字，制作高密度快剪片头、独立文字卡和无字动作间奏。默认只显示卡面原文，保留原有留白。需要中文字幕时，可选择外挂或烧录，字幕与字卡共用一条逐帧时间轴。
 
 [Agent 入口](SKILL.md)　[剪辑手册](references/direction.md)　[分镜格式](references/format.md)　[镜长与字数](references/measurements.md)　[切片目录](assets/clips)　[静帧索引](references/stills.tsv)
 
-## 《化物语》原版快剪预览
+## 更多原版切片
 
 以下动图保留了原片的剪辑节奏。用这个 Skill，可以把自己的文字排进同一组切点。点击动图放大，点击话数查看原始切片。
 
@@ -14,15 +22,6 @@
 |:---:|:---:|:---:|
 | [![红白字卡在横排与竖排间交替](assets/previews/columns.gif)](assets/previews/columns.gif) | [![六行长文切入短句，最后铺开八行文字](assets/previews/density.gif)](assets/previews/density.gif) | [![两帧汉字特写把「次回」变成「最終回」](assets/previews/close-up.gif)](assets/previews/close-up.gif) |
 | [第 13 话](assets/clips/EP13.mp4) · 5.84 秒 | [第 6 话](assets/clips/EP06.mp4) · 3.21 秒 | [第 14 话](assets/clips/EP14.mp4) · 1.50 秒 |
-
-<details>
-<summary>第 9 话 · 单字连切 · 2.79 秒（含快速闪烁，展开观看）</summary>
-
-[![六张单字卡在画面中央交替出现](assets/previews/burst.gif)](assets/previews/burst.gif)
-
-[第 9 话原始切片](assets/clips/EP09.mp4) · 注意画面中央。一秒内切过六张单字卡，最后一句停留 19 帧。
-
-</details>
 
 > 用 $monogatari-cuts 按第 13 话开头七镜的节奏排我的文案。横竖交替，第一张停 42 帧，逐步加快到第七张的 12 帧。保持无字幕。
 
