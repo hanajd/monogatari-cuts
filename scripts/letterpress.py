@@ -106,7 +106,8 @@ class Plate:
         self.fg, self.spot = self.p['fg'], self.p['accent']
         self.im = Image.new('RGB',(WIDTH,HEIGHT),self.p['bg'])
         self.d = ImageDraw.Draw(self.im)
-        self.burn = burn
+        # Unused translations must never shift or resize the original type.
+        self.caption = card.get('zh','') if burn else ''
 
     def mark(self,g,x,y,n,col,sub=False,rotate=False):
         if g.isspace():
@@ -143,8 +144,8 @@ class Plate:
             u+=f.getlength(g)+gap
 
     def captions(self):
-        text=self.card.get('zh','')
-        if not self.burn or not text:
+        text=self.caption
+        if not text:
             return
         rows=flow(text)
         if len(rows)==1 and len(text)>30:
@@ -158,8 +159,8 @@ class Plate:
 
     def block(self,rows,vertical,step=False):
         n=self.card.get('size',88)
-        ceiling=824 if len(self.card.get('zh',''))>30 or '|' in self.card.get('zh','') else 885
-        center=ceiling/2+22 if self.card.get("zh") else 525
+        ceiling=824 if len(self.caption)>30 or '|' in self.caption else 885
+        center=ceiling/2+22 if self.caption else 525
         indexed=self.card.get('index',True)
         while n>=32:
             gap=round(n*self.card.get('tracking',.17))
@@ -214,7 +215,7 @@ class Plate:
         if kind in ('h','v','step'):
             self.block(rows,kind!='h',kind=='step')
         elif kind=='word':
-            center = 411 if card.get("ruby") or card.get("note") else (459 if card.get("zh") else 520)
+            center = 411 if card.get("ruby") or card.get("note") else (459 if self.caption else 520)
             self.line(rows[0],960,center,n or 294,gap=14,limit=1400,minimum=min(n or 110,110))
             self.line(card.get('ruby',''),960,654,38,gap=10)
             self.line(card.get('note',''),960,747,33,gap=8)

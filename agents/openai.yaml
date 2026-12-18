@@ -1,4 +1,4 @@
 interface:
   display_name: "物语快剪 · 字卡与间奏"
-  short_description: "制作高密度双语文字卡、快剪开场和道具转场，逐帧检查字幕切点"
-  default_prompt: "用 $monogatari-cuts 按我的主题制作一段原创快剪开场和一段有道具动作的间奏，交付可改分镜、逐卡图、视频和字幕。"
+  short_description: "制作高密度文字卡、快剪开场和道具转场，默认无字幕，可选逐卡翻译"
+  default_prompt: "用 $monogatari-cuts 按我的主题制作一段原创快剪开场和一段有道具动作的间奏，交付可改分镜、逐卡图和无字幕视频。"

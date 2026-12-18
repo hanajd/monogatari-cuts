@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build contact sheets, frame-locked translations and optional H.264 video."""
+"""Render clean cards and H.264 video, with optional frame-locked translations."""
 import argparse
 import csv
 import json
@@ -119,8 +119,9 @@ def subtitles(shots,fps):
     return '\n'.join(out)+('\n' if out else '')
 
 
-def save_table(folder,shots,fps):
-    (folder/'zh.srt').write_text(subtitles(shots,fps),encoding='utf-8')
+def save_table(folder,shots,fps,*,write_srt=False):
+    if write_srt:
+        (folder/'zh.srt').write_text(subtitles(shots,fps),encoding='utf-8')
     with (folder/'cuts.tsv').open('w',encoding='utf-8',newline='') as f:
         keys='id start stop frames kind palette text zh'.split()
         writer=csv.DictWriter(f,fieldnames=keys,delimiter='\t',extrasaction='ignore')
@@ -207,7 +208,11 @@ def main():
     ap.add_argument('--audio',type=Path)
     ap.add_argument('--font')
     ap.add_argument('--zh-font')
-    ap.add_argument('--no-burn',action='store_true')
+    captions=ap.add_mutually_exclusive_group()
+    captions.add_argument('--subtitles',choices=('off','srt','burn'),default='off',
+                          help='默认 off 无字幕，srt 仅另存字幕，burn 烧录中文字幕并另存 SRT')
+    captions.add_argument('--no-burn',dest='subtitles',action='store_const',const='srt',
+                          help='兼容旧版，等同于 --subtitles srt')
     ap.add_argument('--stills-only',action='store_true')
     args=ap.parse_args()
     if args.out.exists():
@@ -219,13 +224,15 @@ def main():
     if args.audio and (args.stills_only or not args.audio.is_file()):
         ap.error('请指定本地音频文件并去掉 --stills-only')
     rate,cards=load(args.scores,args.fps,args.seconds)
+    if args.subtitles != 'off' and not any(s.get('zh') for s in cards):
+        print('提示：分镜没有 zh 译文，画面无字幕，SRT 为空。',file=sys.stderr)
     fonts=Fonts(args.font,args.zh_font)
     args.out.parent.mkdir(parents=True,exist_ok=True)
     with TemporaryDirectory(dir=args.out.parent) as temp:
         path=Path(temp)/'render'
         path.mkdir()
-        proof(path/'cards',cards,fonts,not args.no_burn,args.width)
-        save_table(path,cards,rate)
+        proof(path/'cards',cards,fonts,args.subtitles=='burn',args.width)
+        save_table(path,cards,rate,write_srt=args.subtitles!='off')
         if not args.stills_only:
             encode(path,cards,rate,args.width,args.audio)
         path.rename(args.out)

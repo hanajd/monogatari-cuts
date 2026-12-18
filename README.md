@@ -1,18 +1,20 @@
-# 物语快剪　Monogatari Cuts
+# Monogatari Cuts
 
-给能读 `SKILL.md`、执行本地命令的 Agent。输入一个主题或一段文字，制作高密度快剪片头、独立文字卡和无字动作间奏。分镜、字卡、字幕和视频共用一条以帧为单位的时间轴。
+**English** · [简体中文](README.zh-CN.md)
 
-[Agent 入口](SKILL.md)　[剪辑手册](references/direction.md)　[分镜格式](references/format.md)　[镜长与字数](references/measurements.md)　[切片目录](assets/clips)　[静帧索引](references/stills.tsv)
+Turn a short passage into a rapid opening sequence, a single title card, or a wordless animated interlude. This Agent Skill uses timing and typography studies from *Bakemonogatari*. By default, only the lettering you design appears on screen. Optional Chinese subtitles follow each card down to the frame.
 
-| 多列与阶梯 | 单字与词条 | 文字构成图形 |
+[Agent instructions](SKILL.md) · [Editing guide](references/direction.md) · [Shot format](references/format.md) · [Timing notes](references/measurements.md) · [Clips](assets/clips) · [Still index](references/stills.tsv)
+
+| Staggered columns | Single character | Type as a shape |
 |:---:|:---:|:---:|
-| [![原图 0052](assets/stills/0052.png)](assets/stills/0052.png) | [![原图 0221](assets/stills/0221.png)](assets/stills/0221.png) | [![原图 0266](assets/stills/0266.png)](assets/stills/0266.png) |
+| [![Still 0052](assets/stills/0052.png)](assets/stills/0052.png) | [![Still 0221](assets/stills/0221.png)](assets/stills/0221.png) | [![Still 0266](assets/stills/0266.png)](assets/stills/0266.png) |
 
-*上图均为《化物语》原始参考静帧。对应编号可在索引中查到原图来源。*
+*Original reference frames from Bakemonogatari. The still index links each number to its source.*
 
-## 接入 Agent
+## Install the skill
 
-将整个仓库克隆到 Agent 的技能目录，保留目录名 `monogatari-cuts`。以 macOS 或 Linux 下的 Codex 用户目录为例，使用 Python 3.10 或更新版本。
+Clone the complete repository into your agent’s skills directory. Keep the folder name `monogatari-cuts`. These commands use the Codex user directory on macOS or Linux and require Python 3.10 or later.
 
 ```sh
 git clone https://github.com/hanajd/monogatari-cuts.git ~/.codex/skills/monogatari-cuts
@@ -23,34 +25,46 @@ python -m pip install -r requirements.txt
 python scripts/library.py verify
 ```
 
-机器需有中日文字体。Linux 可装 Noto Serif CJK 和 Noto Sans CJK，macOS 和 Windows 会尝试匹配系统字体。视频和抽帧需要带 libx264 的 FFmpeg 6 或更新版本，以及 ffprobe。只排版出图可以省略 FFmpeg。渲染不需要 API 密钥或在线服务。
+Install fonts that cover Japanese and Chinese. On Linux, try Noto Serif CJK and Noto Sans CJK. On macOS and Windows, the renderer also checks common system fonts. Video encoding and frame extraction require FFmpeg 6 or later with libx264 and ffprobe. Still cards can be rendered without FFmpeg. Rendering runs locally without API keys.
 
-新开一个 Agent 会话，直接使用下面任一条。其他支持本地命令的 Agent 可以把仓库放到工作区，先要求它读根目录的 [SKILL.md](SKILL.md)，用仓库的 `.venv` 解释器执行脚本。
+Start a new agent session and try one of the prompts below. For other agents that can run local commands, clone into the workspace and ask the agent to read [SKILL.md](SKILL.md) and use this repository’s virtual environment. The detailed editing notes are in Chinese.
 
-> 用 $monogatari-cuts 把我的主题做成约 15 秒的日文快剪开场。对照 EP03 和 EP06，长段要有可回看的细节，每张卡的中文只跟本卡。请交付可改分镜、校样、MP4 和 SRT。
+> Use $monogatari-cuts to make a 15-second opening in Japanese. Compare EP03 and EP06. Give the longer cards details worth pausing for. Deliver the editable shot list, contact sheets and a clean MP4.
 
-> 用 $monogatari-cuts 给这段文字排两版卡面。先试竖排多列，再让两个词共用一个字。只出 PNG。
+> Use $monogatari-cuts to set this passage two ways. Try multiple vertical columns, then cross two words at a shared character. Export PNGs only.
 
-> 用 $monogatari-cuts 给这段副歌设计一次问答。先用文字提出误判，再让道具动作揭晓原因。无字镜清空字幕，回到正片后留足阅读时间。
+> Use $monogatari-cuts to stage a question and answer for this chorus. State a mistaken assumption on a card, then let a moving object reveal what happened. Keep the action wordless and allow time to read when the main sequence returns.
 
-## 在终端直接使用
+## Render from the command line
 
 ```sh
-# 先看镜长和字数，再生成带占位字的 25 镜分镜
+# Inspect shot lengths and character counts, then draft a 25-shot sequence.
 python scripts/retime.py EP03
 python scripts/retime.py EP03 --template -o plan.json
-# 把 plan.json 里的占位字改成自己的稿子，按卡填写 zh
+# Replace the placeholder text in plan.json with your own writing.
 python scripts/cut.py plan.json -o out/proof --stills-only
 python scripts/cut.py plan.json -o out/film
 ```
 
-打开校样检查断句和字幕，再看 `out/film/film.mp4`。每次渲染使用新目录，避免覆盖旧版。默认无声，`--audio` 可接本地音轨。默认烧录中文并另存 SRT。要单独挂字幕可用 `--no-burn`。制作一张卡的最小 JSON、所有版式和动作接口见[分镜格式](references/format.md)。
+Review the line breaks and composition on the contact sheets, then play `out/film/film.mp4`. Use a new output directory for every render. The film is silent unless you supply a local track with `--audio`. See the [shot format](references/format.md) for a single-card JSON file, layout options and motion inserts.
 
-## 查看原始素材
+## Optional subtitles
 
-- [16 段切片](references/clips.tsv)共 5,907 帧。逐镜表有 477 个参考区间。EP01 和 EP15m 含动作，自动检测的边界可能有偏差。EP03 至 EP13 共享切点，句长和画面密度随内容变化。
-- [14 张原始 PNG](assets/stills)覆盖 11 种字卡构图，其中 0001 至 0004 可连看逐字改写。[完整索引](references/stills.tsv)共 176 张，含 152 张字卡和 24 张对照图。静帧编号独立于切片镜号。
-- 图鉴可逐帧查看、按镜号定位并筛选版式。原片仅供观察，渲染器只读取新分镜、字体和可选音频。
+The default render adds no subtitles and writes no SRT. Even when an existing shot list contains translations, their length cannot move or resize the main lettering. To add Chinese subtitles, set `zh` on each relevant shot and use the same mode for proofs and the final render.
+
+| Option | On screen | Writes zh.srt |
+|---|---|---|
+| Omit the flag or use `--subtitles off` | Original lettering only | No |
+| `--subtitles srt` | Same clean image | Yes |
+| `--subtitles burn` | Each translation appears only on its matching card | Yes |
+
+The legacy `--no-burn` option still means `--subtitles srt`. To reproduce the previous default, add `--subtitles burn`. Wordless shots always stay clear.
+
+## Browse the reference library
+
+- [16 clips](references/clips.tsv) cover 5,907 frames in 477 indexed intervals. Boundaries in EP01 and EP15m are approximate where the action continues across frames. EP03 through EP13 share a cut pattern while sentence lengths and text density vary.
+- [14 original PNGs](assets/stills) cover 11 layouts. View 0001 through 0004 in order to see a phrase change character by character. The [full index](references/stills.tsv) lists 152 cards and 24 comparison images. Still numbers are independent of shot numbers.
+- The local viewer supports frame stepping, jumping to a shot and filtering by layout. The renderer takes your own shot list, fonts and optional audio. It never inserts reference footage into your film.
 
 ```sh
 python scripts/library.py list
@@ -59,7 +73,7 @@ python scripts/library.py cards EP03 -o out/EP03
 python scripts/catalog.py -o out/index.html
 ```
 
-浏览器打开 `out/index.html`。要取全套 PNG，以下命令会从固定版本的上游仓库补齐其余原图，校验大小和 Git 对象哈希。完整图片目录约 266 MiB。网络中断后可再次执行，已有相同文件会跳过。补齐后用新文件名生成图鉴。
+Open `out/index.html` in a browser. To see all 176 stills, sync the remaining images from the pinned upstream revision and rebuild the catalog under a new name. The full image directory takes about 266 MiB. The sync command verifies file sizes and Git object hashes. Run it again after an interruption to skip verified files.
 
 ```sh
 python scripts/library.py sync -o out/stills
@@ -67,8 +81,6 @@ python scripts/catalog.py -o out/full.html
 python -m unittest discover -s tests
 ```
 
-## 来源与使用
+## Sources and usage
 
-非官方研究与创作工具。参考切片取自《化物语》。独立静帧来自 [scillidan 的截图集](https://github.com/scillidan/asset_screenshot-bakemonogatari/tree/2b80b94196c7de1c228ea56cb57b6492525693e2/bakemonogatari)，沿用原编号。素材权利归各自权利人。仓库未授予第三方素材的再发布许可。制作新片请使用自己的文字和画面。
-
-**English**　Clone this repository as an Agent Skill or ask your agent to read [SKILL.md](SKILL.md). Install the Python requirements, CJK fonts and FFmpeg. Write a new JSON shot list, then run `python scripts/cut.py plan.json -o out/film`. The renderer exports PNGs, contact sheets, frame ranges, per-card SRT and H.264 video.
+This is an unofficial study and authoring tool. Reference clips come from *Bakemonogatari*. The stills retain their original numbers from [scillidan’s screenshot collection](https://github.com/scillidan/asset_screenshot-bakemonogatari/tree/2b80b94196c7de1c228ea56cb57b6492525693e2/bakemonogatari). Rights to the reference media remain with their respective owners. This repository grants no redistribution rights to third-party media. Use your own writing and artwork in new productions.

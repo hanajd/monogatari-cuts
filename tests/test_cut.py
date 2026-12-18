@@ -78,6 +78,42 @@ class ScoreTests(unittest.TestCase):
         rate, cards = cut.load([self.score("silent.json", shots)])
         self.assertEqual(cut.subtitles(cards, rate), "")
 
+    def test_subtitle_modes(self):
+        fonts = require_fonts(self)
+        # Adjacent equal translations still need separate cues at the cut.
+        score = self.score("cards.json", [CARD, CARD])
+        cues = ("1\n00:00:00,000 --> 00:00:00,125\n月光\n\n"
+                "2\n00:00:00,125 --> 00:00:00,250\n月光\n\n")
+        for mode in ("default", "off", "srt", "legacy", "burn"):
+            with self.subTest(mode=mode):
+                out = self.root / mode
+                flags = {"default": [], "legacy": ["--no-burn"]}.get(mode, ["--subtitles", mode])
+                subprocess.run([sys.executable, str(SCRIPTS / "cut.py"), str(score),
+                                "--stills-only", "--width", "320", "-o", str(out), *flags],
+                               check=True, stdout=subprocess.PIPE)
+                srt = out / "zh.srt"
+                if mode in ("default", "off"):
+                    self.assertFalse(srt.exists())
+                else:
+                    self.assertEqual(srt.read_text(encoding="utf-8"), cues)
+                for serial in (1, 2):
+                    card = dict(CARD, serial=serial)
+                    if mode != "burn":
+                        del card["zh"]
+                    expected = cut.picture(card, fonts, burn=mode == "burn")
+                    with Image.open(out / "cards" / f"{serial:03}.png") as actual:
+                        self.assertEqual(actual.size, (320, 180))
+                        diff = ImageChops.difference(actual, cut.resize(expected, 320))
+                        self.assertIsNone(diff.getbbox())
+
+    def test_subtitle_flags_are_mutually_exclusive(self):
+        score = self.score("cards.json", [CARD])
+        result = subprocess.run([sys.executable, str(SCRIPTS / "cut.py"), str(score),
+                                 "--stills-only", "-o", str(self.root / "conflict"),
+                                 "--subtitles", "burn", "--no-burn"], capture_output=True)
+        self.assertEqual(result.returncode, 2)
+        self.assertIn(b"--no-burn", result.stderr)
+
     @unittest.skipUnless(shutil.which("ffmpeg") and shutil.which("ffprobe"),
                          "Video integration requires FFmpeg and ffprobe")
     def test_encoded_cut_stops_caption_on_first_blank_frame(self):
@@ -87,7 +123,7 @@ class ScoreTests(unittest.TestCase):
                                          dict(CARD, frames=1, zh="星")])
         out = self.root / "render"
         command = [sys.executable, str(SCRIPTS / "cut.py"), str(score),
-                   "--width", "320", "-o", str(out)]
+                   "--subtitles", "burn", "--width", "320", "-o", str(out)]
         subprocess.run(command, check=True, stdout=subprocess.PIPE)
         self.assertEqual((out / "zh.srt").read_text(encoding="utf-8"),
                          "1\n00:00:00,000 --> 00:00:00,125\n月光\n星光\n\n"
@@ -142,9 +178,20 @@ class PictureTests(unittest.TestCase):
                 clean = cut.picture(shot, fonts, False)
                 self.assertIsNotNone(ImageChops.difference(blank, clean).getbbox())
                 burned = cut.picture(shot, fonts, True)
-                diff = ImageChops.difference(clean, burned).getbbox()
-                self.assertIsNotNone(diff)
-                self.assertGreater(diff[1], 900)
+                # Burning can move the main text as well as add a caption.
+                diff = ImageChops.difference(clean, burned)
+                self.assertIsNotNone(diff.crop((0, 900, 1920, 1080)).getbbox())
+                if kind not in ("h", "v", "step", "word"):
+                    self.assertGreater(diff.getbbox()[1], 900)
+
+    def test_unburned_translation_reserves_no_space(self):
+        fonts = require_fonts(self)
+        for kind, text in (("h", "月|星"), ("v", "月星" * 4), ("word", "月")):
+            with self.subTest(kind=kind):
+                card = dict(kind=kind, text=text, palette="ink", frames=3, serial=1)
+                clean = cut.picture(card, fonts, burn=False)
+                translated = cut.picture(dict(card, zh="月光|星光"), fonts, burn=False)
+                self.assertEqual(translated, clean)
 
     def test_motion_changes_without_captions(self):
         self.assertEqual(cut.MOTION, {"clock", "watch", "punch", "train"})
