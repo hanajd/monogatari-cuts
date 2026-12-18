@@ -1,0 +1,478 @@
+clip	fps	shot	first	stop	frames	kind	layout	chars	count_method
+EP01	24000/1001	1	0	10	10	scene			unmeasured
+EP01	24000/1001	2	10	36	26	scene			unmeasured
+EP01	24000/1001	3	36	49	13	card			unmeasured
+EP01	24000/1001	4	49	87	38	scene			unmeasured
+EP01	24000/1001	5	87	99	12	card			unmeasured
+EP01	24000/1001	6	99	141	42	scene			unmeasured
+EP01	24000/1001	7	141	153	12	scene			unmeasured
+EP01	24000/1001	8	153	193	40	scene			unmeasured
+EP01	24000/1001	9	193	198	5	card			unmeasured
+EP01	24000/1001	10	198	203	5	card			unmeasured
+EP01	24000/1001	11	203	208	5	card			unmeasured
+EP01	24000/1001	12	208	240	32	scene			unmeasured
+EP01	24000/1001	13	240	245	5	card			unmeasured
+EP01	24000/1001	14	245	250	5	card			unmeasured
+EP01	24000/1001	15	250	255	5	card			unmeasured
+EP01	24000/1001	16	255	285	30	scene			unmeasured
+EP01	24000/1001	17	285	290	5	card			unmeasured
+EP01	24000/1001	18	290	295	5	card			unmeasured
+EP01	24000/1001	19	295	300	5	card			unmeasured
+EP01	24000/1001	20	300	333	33	scene			unmeasured
+EP01	24000/1001	21	333	338	5	scene			unmeasured
+EP01	24000/1001	22	338	343	5	scene			unmeasured
+EP01	24000/1001	23	343	348	5	scene			unmeasured
+EP01	24000/1001	24	348	357	9	scene			unmeasured
+EP01	24000/1001	25	357	358	1	graphic			unmeasured
+EP01	24000/1001	26	358	359	1	graphic			unmeasured
+EP01	24000/1001	27	359	360	1	graphic			unmeasured
+EP01	24000/1001	28	360	361	1	graphic			unmeasured
+EP01	24000/1001	29	361	363	2	graphic			unmeasured
+EP01	24000/1001	30	363	364	1	graphic			unmeasured
+EP01	24000/1001	31	364	365	1	graphic			unmeasured
+EP01	24000/1001	32	365	367	2	graphic			unmeasured
+EP01	24000/1001	33	367	368	1	graphic			unmeasured
+EP01	24000/1001	34	368	369	1	graphic			unmeasured
+EP01	24000/1001	35	369	373	4	card			unmeasured
+EP01	24000/1001	36	373	377	4	scene			unmeasured
+EP01	24000/1001	37	377	381	4	scene			unmeasured
+EP01	24000/1001	38	381	385	4	scene			unmeasured
+EP01	24000/1001	39	385	409	24	scene			unmeasured
+EP01	24000/1001	40	409	452	43	scene			unmeasured
+EP01	24000/1001	41	452	457	5	card			unmeasured
+EP01	24000/1001	42	457	462	5	card			unmeasured
+EP01	24000/1001	43	462	467	5	card			unmeasured
+EP01	24000/1001	44	467	475	8	scene			unmeasured
+EP01	24000/1001	45	475	476	1	scene			unmeasured
+EP01	24000/1001	46	476	482	6	scene			unmeasured
+EP01	24000/1001	47	482	490	8	card			unmeasured
+EP01	24000/1001	48	490	498	8	card			unmeasured
+EP01	24000/1001	49	498	575	77	scene			unmeasured
+EP01	24000/1001	50	575	580	5	card			unmeasured
+EP01	24000/1001	51	580	585	5	card			unmeasured
+EP01	24000/1001	52	585	590	5	card			unmeasured
+EP01	24000/1001	53	590	646	56	scene			unmeasured
+EP01	24000/1001	54	646	655	9	scene			unmeasured
+EP01	24000/1001	55	655	671	16	scene			unmeasured
+EP01	24000/1001	56	671	680	9	scene			unmeasured
+EP01	24000/1001	57	680	689	9	scene			unmeasured
+EP01	24000/1001	58	689	765	76	scene			unmeasured
+EP01	24000/1001	59	765	766	1	scene			unmeasured
+EP01	24000/1001	60	766	767	1	scene			unmeasured
+EP01	24000/1001	61	767	778	11	scene			unmeasured
+EP01	24000/1001	62	778	780	2	scene			unmeasured
+EP01	24000/1001	63	780	782	2	scene			unmeasured
+EP01	24000/1001	64	782	784	2	scene			unmeasured
+EP01	24000/1001	65	784	786	2	scene			unmeasured
+EP01	24000/1001	66	786	788	2	scene			unmeasured
+EP01	24000/1001	67	788	790	2	scene			unmeasured
+EP01	24000/1001	68	790	797	7	card			unmeasured
+EP01	24000/1001	69	797	802	5	card			unmeasured
+EP01	24000/1001	70	802	814	12	scene			unmeasured
+EP01	24000/1001	71	814	818	4	scene			unmeasured
+EP01	24000/1001	72	818	824	6	scene			unmeasured
+EP01	24000/1001	73	824	826	2	scene			unmeasured
+EP01	24000/1001	74	826	836	10	scene			unmeasured
+EP01	24000/1001	75	836	838	2	scene			unmeasured
+EP01	24000/1001	76	838	840	2	scene			unmeasured
+EP01	24000/1001	77	840	841	1	scene			unmeasured
+EP01	24000/1001	78	841	842	1	scene			unmeasured
+EP01	24000/1001	79	842	844	2	scene			unmeasured
+EP01	24000/1001	80	844	845	1	scene			unmeasured
+EP01	24000/1001	81	845	846	1	scene			unmeasured
+EP01	24000/1001	82	846	848	2	scene			unmeasured
+EP01	24000/1001	83	848	850	2	scene			unmeasured
+EP01	24000/1001	84	850	857	7	card			unmeasured
+EP01	24000/1001	85	857	862	5	card			unmeasured
+EP01	24000/1001	86	862	874	12	scene			unmeasured
+EP01	24000/1001	87	874	877	3	scene			unmeasured
+EP01	24000/1001	88	877	879	2	scene			unmeasured
+EP01	24000/1001	89	879	881	2	scene			unmeasured
+EP01	24000/1001	90	881	886	5	scene			unmeasured
+EP01	24000/1001	91	886	893	7	card			unmeasured
+EP01	24000/1001	92	893	898	5	card			unmeasured
+EP01	24000/1001	93	898	910	12	scene			unmeasured
+EP01	24000/1001	94	910	922	12	scene			unmeasured
+EP01	24000/1001	95	922	929	7	card			unmeasured
+EP01	24000/1001	96	929	934	5	card			unmeasured
+EP01	24000/1001	97	934	946	12	scene			unmeasured
+EP01	24000/1001	98	946	960	14	scene			unmeasured
+EP01	24000/1001	99	960	965	5	card			unmeasured
+EP01	24000/1001	100	965	972	7	scene			unmeasured
+EP01	24000/1001	101	972	977	5	card			unmeasured
+EP01	24000/1001	102	977	984	7	scene			unmeasured
+EP01	24000/1001	103	984	989	5	card			unmeasured
+EP01	24000/1001	104	989	996	7	scene			unmeasured
+EP01	24000/1001	105	996	1001	5	card			unmeasured
+EP01	24000/1001	106	1001	1008	7	scene			unmeasured
+EP01	24000/1001	107	1008	1013	5	card			unmeasured
+EP01	24000/1001	108	1013	1020	7	scene			unmeasured
+EP01	24000/1001	109	1020	1025	5	card			unmeasured
+EP01	24000/1001	110	1025	1032	7	card			unmeasured
+EP01	24000/1001	111	1032	1104	72	title			unmeasured
+EP02	24000/1001	1	0	27	27	card	横1行	10	exact
+EP02	24000/1001	2	27	50	23	card	竖2列	16	exact
+EP02	24000/1001	3	50	69	19	card	横2行	19	exact
+EP02	24000/1001	4	69	85	16	card	竖1列	12	exact
+EP02	24000/1001	5	85	100	15	card	横3行	24	estimate
+EP02	24000/1001	6	100	113	13	card	竖5列	43	estimate
+EP02	24000/1001	7	113	125	12	card	横1行	5	exact
+EP02	24000/1001	8	125	136	11	card	竖4列	29	estimate
+EP02	24000/1001	9	136	146	10	card	横3行	32	estimate
+EP02	24000/1001	10	146	154	8	card	竖1列	8	estimate
+EP02	24000/1001	11	154	162	8	card	横8行	82	estimate
+EP02	24000/1001	12	162	170	8	card	竖3列	20	estimate
+EP02	24000/1001	13	170	177	7	card	横5行	96	estimate
+EP02	24000/1001	14	177	182	5	card	竖2列	16	estimate
+EP02	24000/1001	15	182	189	7	card	横5行	89	estimate
+EP02	24000/1001	16	189	194	5	card	竖1列	6	estimate
+EP02	24000/1001	17	194	199	5	single	居中单字	1	exact
+EP02	24000/1001	18	199	203	4	single	居中单字	1	exact
+EP02	24000/1001	19	203	206	3	single	居中单字	1	exact
+EP02	24000/1001	20	206	210	4	single	居中单字	1	exact
+EP02	24000/1001	21	210	213	3	single	居中单字	1	exact
+EP02	24000/1001	22	213	218	5	single	居中单字	1	exact
+EP02	24000/1001	23	218	220	2	single	居中单字	1	exact
+EP02	24000/1001	24	220	223	3	single	居中单字	1	exact
+EP02	24000/1001	25	223	226	3	single	居中单字	1	exact
+EP02	24000/1001	26	226	229	3	single	居中单字	1	exact
+EP02	24000/1001	27	229	232	3	single	居中单字	1	exact
+EP02	24000/1001	28	232	235	3	single	居中单字	1	exact
+EP02	24000/1001	29	235	238	3	single	居中单字	1	exact
+EP02	24000/1001	30	238	242	4	single	居中单字	1	exact
+EP02	24000/1001	31	242	244	2	single	居中单字	1	exact
+EP02	24000/1001	32	244	247	3	single	居中单字	1	exact
+EP02	24000/1001	33	247	250	3	single	居中单字	1	exact
+EP02	24000/1001	34	250	253	3	single	居中单字	1	exact
+EP02	24000/1001	35	253	256	3	single	居中单字	1	exact
+EP02	24000/1001	36	256	259	3	single	居中单字	1	exact
+EP02	24000/1001	37	259	262	3	single	居中单字	1	exact
+EP02	24000/1001	38	262	266	4	single	居中单字	1	exact
+EP02	24000/1001	39	266	269	3	single	居中单字	1	exact
+EP02	24000/1001	40	269	288	19	card	横6行	85	estimate
+EP02	24000/1001	41	288	290	2	credit	横1行署名	9	exact
+EP02	24000/1001	42	290	312	22	title	横1行主标题	9	exact
+EP03	24000/1001	1	0	42	42	card	横1行	3	exact
+EP03	24000/1001	2	42	65	23	card	竖3列	24	estimate
+EP03	24000/1001	3	65	84	19	card	横1行	5	exact
+EP03	24000/1001	4	84	100	16	card	竖1列	14	estimate
+EP03	24000/1001	5	100	115	15	card	横1行	20	estimate
+EP03	24000/1001	6	115	128	13	card	竖2列	23	estimate
+EP03	24000/1001	7	128	140	12	card	横2行	61	estimate
+EP03	24000/1001	8	140	151	11	card	竖4列	31	estimate
+EP03	24000/1001	9	151	161	10	card	横1行	26	estimate
+EP03	24000/1001	10	161	169	8	card	竖1列	12	estimate
+EP03	24000/1001	11	169	177	8	card	横1行	17	estimate
+EP03	24000/1001	12	177	185	8	card	竖1列	13	estimate
+EP03	24000/1001	13	185	192	7	card	横1行	13	estimate
+EP03	24000/1001	14	192	197	5	card	竖1列	8	estimate
+EP03	24000/1001	15	197	204	7	card	横1行	13	estimate
+EP03	24000/1001	16	204	209	5	card	竖2列	15	estimate
+EP03	24000/1001	17	209	214	5	single	居中单字	1	exact
+EP03	24000/1001	18	214	218	4	single	居中单字	1	exact
+EP03	24000/1001	19	218	221	3	single	居中单字	1	exact
+EP03	24000/1001	20	221	225	4	single	居中单字	1	exact
+EP03	24000/1001	21	225	228	3	single	居中单字	1	exact
+EP03	24000/1001	22	228	233	5	single	居中单字	1	exact
+EP03	24000/1001	23	233	252	19	card	横3行	72	estimate
+EP03	24000/1001	24	252	254	2	credit	横1行署名	9	exact
+EP03	24000/1001	25	254	360	106	title	横1行主标题	10	exact
+EP04	24000/1001	1	0	42	42	card	横排		unmeasured
+EP04	24000/1001	2	42	65	23	card	竖排		unmeasured
+EP04	24000/1001	3	65	84	19	card	横排		unmeasured
+EP04	24000/1001	4	84	100	16	card	竖排		unmeasured
+EP04	24000/1001	5	100	115	15	card	横排		unmeasured
+EP04	24000/1001	6	115	128	13	card	竖排		unmeasured
+EP04	24000/1001	7	128	140	12	card	横排		unmeasured
+EP04	24000/1001	8	140	151	11	card	竖排		unmeasured
+EP04	24000/1001	9	151	161	10	card	横排		unmeasured
+EP04	24000/1001	10	161	169	8	card	竖排		unmeasured
+EP04	24000/1001	11	169	177	8	card	横排		unmeasured
+EP04	24000/1001	12	177	185	8	card	竖排		unmeasured
+EP04	24000/1001	13	185	192	7	card	横排		unmeasured
+EP04	24000/1001	14	192	197	5	card	竖排		unmeasured
+EP04	24000/1001	15	197	204	7	card	横排		unmeasured
+EP04	24000/1001	16	204	209	5	card	竖排		unmeasured
+EP04	24000/1001	17	209	214	5	single	居中单字		unmeasured
+EP04	24000/1001	18	214	218	4	single	居中单字		unmeasured
+EP04	24000/1001	19	218	221	3	single	居中单字		unmeasured
+EP04	24000/1001	20	221	225	4	single	居中单字		unmeasured
+EP04	24000/1001	21	225	228	3	single	居中单字		unmeasured
+EP04	24000/1001	22	228	233	5	single	居中单字		unmeasured
+EP04	24000/1001	23	233	252	19	card	横排		unmeasured
+EP04	24000/1001	24	252	254	2	credit	横1行署名		unmeasured
+EP04	24000/1001	25	254	360	106	title	横排主标题		unmeasured
+EP05	24000/1001	1	0	42	42	card	横排		unmeasured
+EP05	24000/1001	2	42	65	23	card	竖排		unmeasured
+EP05	24000/1001	3	65	84	19	card	横排		unmeasured
+EP05	24000/1001	4	84	100	16	card	竖排		unmeasured
+EP05	24000/1001	5	100	115	15	card	横排		unmeasured
+EP05	24000/1001	6	115	128	13	card	竖排		unmeasured
+EP05	24000/1001	7	128	140	12	card	横排		unmeasured
+EP05	24000/1001	8	140	151	11	card	竖排		unmeasured
+EP05	24000/1001	9	151	161	10	card	横排		unmeasured
+EP05	24000/1001	10	161	169	8	card	竖排		unmeasured
+EP05	24000/1001	11	169	177	8	card	横排		unmeasured
+EP05	24000/1001	12	177	185	8	card	竖排		unmeasured
+EP05	24000/1001	13	185	192	7	card	横排		unmeasured
+EP05	24000/1001	14	192	197	5	card	竖排		unmeasured
+EP05	24000/1001	15	197	204	7	card	横排		unmeasured
+EP05	24000/1001	16	204	209	5	card	竖排		unmeasured
+EP05	24000/1001	17	209	214	5	single	居中单字		unmeasured
+EP05	24000/1001	18	214	218	4	single	居中单字		unmeasured
+EP05	24000/1001	19	218	221	3	single	居中单字		unmeasured
+EP05	24000/1001	20	221	225	4	single	居中单字		unmeasured
+EP05	24000/1001	21	225	228	3	single	居中单字		unmeasured
+EP05	24000/1001	22	228	233	5	single	居中单字		unmeasured
+EP05	24000/1001	23	233	252	19	card	横排		unmeasured
+EP05	24000/1001	24	252	254	2	credit	横1行署名		unmeasured
+EP05	24000/1001	25	254	360	106	title	横排主标题		unmeasured
+EP06	24000/1001	1	0	42	42	card	横5行	65	estimate
+EP06	24000/1001	2	42	65	23	card	竖1列	13	estimate
+EP06	24000/1001	3	65	84	19	card	横4行	48	estimate
+EP06	24000/1001	4	84	100	16	card	竖3列	23	estimate
+EP06	24000/1001	5	100	115	15	card	横6行	128	estimate
+EP06	24000/1001	6	115	128	13	card	竖2列	20	estimate
+EP06	24000/1001	7	128	140	12	card	横1行	17	estimate
+EP06	24000/1001	8	140	151	11	card	竖3列	17	estimate
+EP06	24000/1001	9	151	161	10	card	横1行	20	estimate
+EP06	24000/1001	10	161	169	8	card	竖2列	15	estimate
+EP06	24000/1001	11	169	177	8	card	横8行	137	estimate
+EP06	24000/1001	12	177	185	8	card	竖1列	8	exact
+EP06	24000/1001	13	185	192	7	card	横2行	39	estimate
+EP06	24000/1001	14	192	197	5	card	竖2列	11	estimate
+EP06	24000/1001	15	197	204	7	card	横1行	21	estimate
+EP06	24000/1001	16	204	209	5	card	竖1列	11	estimate
+EP06	24000/1001	17	209	214	5	single	居中单字	1	exact
+EP06	24000/1001	18	214	218	4	single	居中单字	1	exact
+EP06	24000/1001	19	218	221	3	single	居中单字	1	exact
+EP06	24000/1001	20	221	225	4	single	居中单字	1	exact
+EP06	24000/1001	21	225	228	3	single	居中单字	1	exact
+EP06	24000/1001	22	228	233	5	single	居中单字	1	exact
+EP06	24000/1001	23	233	252	19	card	竖2列	26	estimate
+EP06	24000/1001	24	252	254	2	credit	横1行署名	9	exact
+EP06	24000/1001	25	254	360	106	title	竖2列主标题	10	exact
+EP07	24000/1001	1	0	42	42	card	横排		unmeasured
+EP07	24000/1001	2	42	65	23	card	竖排		unmeasured
+EP07	24000/1001	3	65	84	19	card	横排		unmeasured
+EP07	24000/1001	4	84	100	16	card	竖排		unmeasured
+EP07	24000/1001	5	100	115	15	card	横排		unmeasured
+EP07	24000/1001	6	115	128	13	card	竖排		unmeasured
+EP07	24000/1001	7	128	140	12	card	横排		unmeasured
+EP07	24000/1001	8	140	151	11	card	竖排		unmeasured
+EP07	24000/1001	9	151	161	10	card	横排		unmeasured
+EP07	24000/1001	10	161	169	8	card	竖排		unmeasured
+EP07	24000/1001	11	169	177	8	card	横排		unmeasured
+EP07	24000/1001	12	177	185	8	card	竖排		unmeasured
+EP07	24000/1001	13	185	192	7	card	横排		unmeasured
+EP07	24000/1001	14	192	197	5	card	竖排		unmeasured
+EP07	24000/1001	15	197	204	7	card	横排		unmeasured
+EP07	24000/1001	16	204	209	5	card	竖排		unmeasured
+EP07	24000/1001	17	209	214	5	single	居中单字		unmeasured
+EP07	24000/1001	18	214	218	4	single	居中单字		unmeasured
+EP07	24000/1001	19	218	221	3	single	居中单字		unmeasured
+EP07	24000/1001	20	221	225	4	single	居中单字		unmeasured
+EP07	24000/1001	21	225	228	3	single	居中单字		unmeasured
+EP07	24000/1001	22	228	233	5	single	居中单字		unmeasured
+EP07	24000/1001	23	233	252	19	card	竖排		unmeasured
+EP07	24000/1001	24	252	254	2	credit	横1行署名		unmeasured
+EP07	24000/1001	25	254	360	106	title	竖排主标题		unmeasured
+EP08	24000/1001	1	0	42	42	card	横排		unmeasured
+EP08	24000/1001	2	42	65	23	card	竖排		unmeasured
+EP08	24000/1001	3	65	84	19	card	横排		unmeasured
+EP08	24000/1001	4	84	100	16	card	竖排		unmeasured
+EP08	24000/1001	5	100	115	15	card	横排		unmeasured
+EP08	24000/1001	6	115	128	13	card	竖排		unmeasured
+EP08	24000/1001	7	128	140	12	card	横排		unmeasured
+EP08	24000/1001	8	140	151	11	card	竖排		unmeasured
+EP08	24000/1001	9	151	161	10	card	横排		unmeasured
+EP08	24000/1001	10	161	169	8	card	竖排		unmeasured
+EP08	24000/1001	11	169	177	8	card	横排		unmeasured
+EP08	24000/1001	12	177	185	8	card	竖排		unmeasured
+EP08	24000/1001	13	185	192	7	card	横排		unmeasured
+EP08	24000/1001	14	192	197	5	card	竖排		unmeasured
+EP08	24000/1001	15	197	204	7	card	横排		unmeasured
+EP08	24000/1001	16	204	209	5	card	竖排		unmeasured
+EP08	24000/1001	17	209	214	5	single	居中单字		unmeasured
+EP08	24000/1001	18	214	218	4	single	居中单字		unmeasured
+EP08	24000/1001	19	218	221	3	single	居中单字		unmeasured
+EP08	24000/1001	20	221	225	4	single	居中单字		unmeasured
+EP08	24000/1001	21	225	228	3	single	居中单字		unmeasured
+EP08	24000/1001	22	228	233	5	single	居中单字		unmeasured
+EP08	24000/1001	23	233	252	19	card	竖排		unmeasured
+EP08	24000/1001	24	252	254	2	credit	横1行署名		unmeasured
+EP08	24000/1001	25	254	360	106	title	竖排主标题		unmeasured
+EP09	24000/1001	1	0	42	42	card	横1行	22	estimate
+EP09	24000/1001	2	42	65	23	card	竖1列	10	estimate
+EP09	24000/1001	3	65	84	19	card	横2行	35	estimate
+EP09	24000/1001	4	84	100	16	card	竖1列	6	exact
+EP09	24000/1001	5	100	115	15	card	横3行	42	estimate
+EP09	24000/1001	6	115	128	13	card	竖3列	19	estimate
+EP09	24000/1001	7	128	140	12	card	横1行	24	estimate
+EP09	24000/1001	8	140	151	11	card	竖3列	20	estimate
+EP09	24000/1001	9	151	161	10	card	横2行	30	estimate
+EP09	24000/1001	10	161	169	8	card	竖2列	15	estimate
+EP09	24000/1001	11	169	177	8	card	横2行	35	estimate
+EP09	24000/1001	12	177	185	8	card	竖1列	9	estimate
+EP09	24000/1001	13	185	192	7	card	横1行	11	exact
+EP09	24000/1001	14	192	197	5	card	竖1列	6	exact
+EP09	24000/1001	15	197	204	7	card	横1行	16	estimate
+EP09	24000/1001	16	204	209	5	card	竖3列	28	estimate
+EP09	24000/1001	17	209	214	5	single	居中单字	1	exact
+EP09	24000/1001	18	214	218	4	single	居中单字	1	exact
+EP09	24000/1001	19	218	221	3	single	居中单字	1	exact
+EP09	24000/1001	20	221	225	4	single	居中单字	1	exact
+EP09	24000/1001	21	225	228	3	single	居中单字	1	exact
+EP09	24000/1001	22	228	233	5	single	居中单字	1	exact
+EP09	24000/1001	23	233	252	19	card	横2行	36	estimate
+EP09	24000/1001	24	252	254	2	credit	横1行署名	9	exact
+EP09	24000/1001	25	254	360	106	title	竖2列主标题	10	exact
+EP10	24000/1001	1	0	42	42	card	横排		unmeasured
+EP10	24000/1001	2	42	65	23	card	竖排		unmeasured
+EP10	24000/1001	3	65	84	19	card	横排		unmeasured
+EP10	24000/1001	4	84	100	16	card	竖排		unmeasured
+EP10	24000/1001	5	100	115	15	card	横排		unmeasured
+EP10	24000/1001	6	115	128	13	card	竖排		unmeasured
+EP10	24000/1001	7	128	140	12	card	横排		unmeasured
+EP10	24000/1001	8	140	151	11	card	竖排		unmeasured
+EP10	24000/1001	9	151	161	10	card	横排		unmeasured
+EP10	24000/1001	10	161	169	8	card	竖排		unmeasured
+EP10	24000/1001	11	169	177	8	card	横排		unmeasured
+EP10	24000/1001	12	177	185	8	card	竖排		unmeasured
+EP10	24000/1001	13	185	192	7	card	横排		unmeasured
+EP10	24000/1001	14	192	197	5	card	竖排		unmeasured
+EP10	24000/1001	15	197	204	7	card	横排		unmeasured
+EP10	24000/1001	16	204	209	5	card	竖排		unmeasured
+EP10	24000/1001	17	209	214	5	single	居中单字		unmeasured
+EP10	24000/1001	18	214	218	4	single	居中单字		unmeasured
+EP10	24000/1001	19	218	221	3	single	居中单字		unmeasured
+EP10	24000/1001	20	221	225	4	single	居中单字		unmeasured
+EP10	24000/1001	21	225	228	3	single	居中单字		unmeasured
+EP10	24000/1001	22	228	233	5	single	居中单字		unmeasured
+EP10	24000/1001	23	233	252	19	card	横排		unmeasured
+EP10	24000/1001	24	252	254	2	credit	横1行署名		unmeasured
+EP10	24000/1001	25	254	360	106	title	竖排主标题		unmeasured
+EP11	24000/1001	1	0	42	42	card	横1行	5	exact
+EP11	24000/1001	2	42	65	23	card	竖1列	18	estimate
+EP11	24000/1001	3	65	84	19	card	横2行	26	estimate
+EP11	24000/1001	4	84	100	16	card	竖1列	5	exact
+EP11	24000/1001	5	100	115	15	card	横1行	3	exact
+EP11	24000/1001	6	115	128	13	card	竖1列	17	estimate
+EP11	24000/1001	7	128	140	12	card	横3行	46	estimate
+EP11	24000/1001	8	140	151	11	card	竖1列	4	exact
+EP11	24000/1001	9	151	161	10	card	横1行	11	exact
+EP11	24000/1001	10	161	169	8	card	竖2列	18	estimate
+EP11	24000/1001	11	169	177	8	card	横3行	28	estimate
+EP11	24000/1001	12	177	185	8	card	竖2列	24	estimate
+EP11	24000/1001	13	185	192	7	card	横5行	105	estimate
+EP11	24000/1001	14	192	197	5	card	竖1列	13	estimate
+EP11	24000/1001	15	197	204	7	card	横5行	100	estimate
+EP11	24000/1001	16	204	209	5	card	竖8列	86	estimate
+EP11	24000/1001	17	209	214	5	single	居中单字	1	exact
+EP11	24000/1001	18	214	218	4	single	居中单字	1	exact
+EP11	24000/1001	19	218	221	3	single	居中单字	1	exact
+EP11	24000/1001	20	221	225	4	single	居中单字	1	exact
+EP11	24000/1001	21	225	228	3	single	居中单字	1	exact
+EP11	24000/1001	22	228	233	5	single	居中单字	1	exact
+EP11	24000/1001	23	233	252	19	card	横2行	26	estimate
+EP11	24000/1001	24	252	254	2	credit	横1行署名	9	exact
+EP11	24000/1001	25	254	360	106	title	横1行主标题	10	exact
+EP12	24000/1001	1	0	42	42	card	横排		unmeasured
+EP12	24000/1001	2	42	65	23	card	竖排		unmeasured
+EP12	24000/1001	3	65	84	19	card	横排		unmeasured
+EP12	24000/1001	4	84	100	16	card	竖排		unmeasured
+EP12	24000/1001	5	100	115	15	card	横排		unmeasured
+EP12	24000/1001	6	115	128	13	card	竖排		unmeasured
+EP12	24000/1001	7	128	140	12	card	横排		unmeasured
+EP12	24000/1001	8	140	151	11	card	竖排		unmeasured
+EP12	24000/1001	9	151	161	10	card	横排		unmeasured
+EP12	24000/1001	10	161	169	8	card	竖排		unmeasured
+EP12	24000/1001	11	169	177	8	card	横排		unmeasured
+EP12	24000/1001	12	177	185	8	card	竖排		unmeasured
+EP12	24000/1001	13	185	192	7	card	横排		unmeasured
+EP12	24000/1001	14	192	197	5	card	竖排		unmeasured
+EP12	24000/1001	15	197	204	7	card	横排		unmeasured
+EP12	24000/1001	16	204	209	5	card	竖排		unmeasured
+EP12	24000/1001	17	209	214	5	single	居中单字		unmeasured
+EP12	24000/1001	18	214	218	4	single	居中单字		unmeasured
+EP12	24000/1001	19	218	221	3	single	居中单字		unmeasured
+EP12	24000/1001	20	221	225	4	single	居中单字		unmeasured
+EP12	24000/1001	21	225	228	3	single	居中单字		unmeasured
+EP12	24000/1001	22	228	233	5	single	居中单字		unmeasured
+EP12	24000/1001	23	233	252	19	card	横排		unmeasured
+EP12	24000/1001	24	252	254	2	credit	横1行署名		unmeasured
+EP12	24000/1001	25	254	360	106	title	横排主标题		unmeasured
+EP13	24000/1001	1	0	42	42	card	横1行	6	exact
+EP13	24000/1001	2	42	65	23	card	竖2列	22	estimate
+EP13	24000/1001	3	65	84	19	card	横1行	13	exact
+EP13	24000/1001	4	84	100	16	card	竖1列	8	exact
+EP13	24000/1001	5	100	115	15	card	横1行	6	estimate
+EP13	24000/1001	6	115	128	13	card	竖2列	19	estimate
+EP13	24000/1001	7	128	140	12	card	横5行	86	estimate
+EP13	24000/1001	8	140	151	11	card	竖2列	25	estimate
+EP13	24000/1001	9	151	161	10	card	横1行	7	exact
+EP13	24000/1001	10	161	169	8	card	竖4列	40	estimate
+EP13	24000/1001	11	169	177	8	card	横1行	18	estimate
+EP13	24000/1001	12	177	185	8	card	竖3列	34	estimate
+EP13	24000/1001	13	185	192	7	card	横1行	3	exact
+EP13	24000/1001	14	192	197	5	card	竖1列	16	estimate
+EP13	24000/1001	15	197	204	7	card	横1行	17	estimate
+EP13	24000/1001	16	204	209	5	card	竖1列	15	estimate
+EP13	24000/1001	17	209	214	5	single	居中单字	1	exact
+EP13	24000/1001	18	214	218	4	single	居中单字	1	exact
+EP13	24000/1001	19	218	221	3	single	居中单字	1	exact
+EP13	24000/1001	20	221	225	4	single	居中单字	1	exact
+EP13	24000/1001	21	225	228	3	single	居中单字	1	exact
+EP13	24000/1001	22	228	233	5	single	居中单字	1	exact
+EP13	24000/1001	23	233	252	19	card	横2行	30	estimate
+EP13	24000/1001	24	252	254	2	credit	横1行署名	9	exact
+EP13	24000/1001	25	254	360	106	title	横1行主标题	10	exact
+EP14	24000/1001	1	0	12	12	blank	无字色面		unmeasured
+EP14	24000/1001	2	12	29	17	card	横2字		unmeasured
+EP14	24000/1001	3	29	30	1	graphic	局部放大		unmeasured
+EP14	24000/1001	4	30	31	1	graphic	局部放大		unmeasured
+EP14	24000/1001	5	31	48	17	card	横3字		unmeasured
+EP14	24000/1001	6	48	120	72	title	横1行主标题		unmeasured
+EP15	24000/1001	1	0	2	2	card	单字与旁注		unmeasured
+EP15	24000/1001	2	2	48	46	card	横1行及旁注		unmeasured
+EP15m	24000/1001	1	0	3	3	card	短字卡		unmeasured
+EP15m	24000/1001	2	3	51	48	card	短字卡		unmeasured
+EP15m	24000/1001	3	51	57	6	card	回忆标记		unmeasured
+EP15m	24000/1001	4	57	75	18	scene			unmeasured
+EP15m	24000/1001	5	75	98	23	scene			unmeasured
+EP15m	24000/1001	6	98	104	6	card	短字卡		unmeasured
+EP15m	24000/1001	7	104	116	12	scene			unmeasured
+EP15m	24000/1001	8	116	124	8	scene			unmeasured
+EP15m	24000/1001	9	124	132	8	scene			unmeasured
+EP15m	24000/1001	10	132	140	8	scene			unmeasured
+EP15m	24000/1001	11	140	147	7	scene			unmeasured
+EP15m	24000/1001	12	147	148	1	scene			unmeasured
+EP15m	24000/1001	13	148	152	4	scene			unmeasured
+EP15m	24000/1001	14	152	158	6	card	回忆标记		unmeasured
+EP15m	24000/1001	15	158	159	1	scene			unmeasured
+EP15m	24000/1001	16	159	160	1	scene			unmeasured
+EP15m	24000/1001	17	160	172	12	scene			unmeasured
+EP15m	24000/1001	18	172	186	14	scene			unmeasured
+EP15m	24000/1001	19	186	188	2	scene			unmeasured
+EP15m	24000/1001	20	188	192	4	scene			unmeasured
+EP15m	24000/1001	21	192	198	6	scene			unmeasured
+EP15m	24000/1001	22	198	200	2	scene			unmeasured
+EP15m	24000/1001	23	200	206	6	card	回忆标记		unmeasured
+EP15m	24000/1001	24	206	220	14	scene			unmeasured
+EP15m	24000/1001	25	220	222	2	scene			unmeasured
+EP15m	24000/1001	26	222	224	2	scene			unmeasured
+EP15m	24000/1001	27	224	225	1	scene			unmeasured
+EP15m	24000/1001	28	225	226	1	scene			unmeasured
+EP15m	24000/1001	29	226	228	2	scene			unmeasured
+EP15m	24000/1001	30	228	229	1	scene			unmeasured
+EP15m	24000/1001	31	229	230	1	scene			unmeasured
+EP15m	24000/1001	32	230	232	2	scene			unmeasured
+EP15m	24000/1001	33	232	234	2	scene			unmeasured
+EP15m	24000/1001	34	234	248	14	scene			unmeasured
+EP15m	24000/1001	35	248	252	4	scene			unmeasured
+EP15m	24000/1001	36	252	254	2	scene			unmeasured
+EP15m	24000/1001	37	254	256	2	scene			unmeasured
+EP15m	24000/1001	38	256	262	6	scene			unmeasured
+EP15m	24000/1001	39	262	321	59	scene			unmeasured
+EP15m	24000/1001	40	321	351	30	scene			unmeasured
+EP15m	24000/1001	41	351	363	12	card	短字卡		unmeasured
