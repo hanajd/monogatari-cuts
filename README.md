@@ -1,22 +1,73 @@
-# Monogatari Cuts
+# ![Monogatari Cuts · 物语快剪](assets/gallery/cover.svg)
 
-**English** · [简体中文](README.zh-CN.md)
+**English**　/　[简体中文](README.zh-CN.md)　 ·　 [Library](study/README.md)　 [Techniques](references/techniques.md)　 [Install](#install-the-skill)　 [Format](references/format.md)　 [Skill](SKILL.md)
+
+**Study the cuts in *Bakemonogatari*.** Follow a passage across 25 shots, then set your own writing as a title card, a rapid opening or a wordless interlude. Chinese subtitles are optional, as a separate track or burned in.
 
 ## Original cuts from *Bakemonogatari*
 
-**EP09 · Full opening** · 25 shots · 15.02 s · Rapid flashing
+**EP09　 /　 25 shots · 15.02 s**　Watch the lines switch direction, then count six single characters. How long does the final title stay on screen?
 
-![The complete episode 9 opening, from the first line through six single-character cuts to the final title](assets/previews/ep09-full.gif)
+> Rapid flashing and spoilers below. Select a GIF to enlarge it or an episode number for the MP4.
 
-[Open full GIF](https://raw.githubusercontent.com/hanajd/monogatari-cuts/main/assets/previews/ep09-full.gif) · [Source MP4](assets/clips/EP09.mp4)
+<p align="center"><a href="assets/previews/ep09-full.gif"><img width="640" src="assets/previews/ep09-full.gif" alt="All 25 shots of episode 9"></a></p>
 
-Turn a short passage into a rapid opening sequence, a single title card, or a wordless animated interlude. This Agent Skill uses timing and typography studies from *Bakemonogatari*. By default, only the lettering you design appears on screen. Optional Chinese subtitles follow each card down to the frame.
+[EP09 MP4](assets/clips/EP09.mp4)　 ·　 [Shot boundaries](references/reference-cuts.tsv)　 ·　 [Timing and character counts](references/measurements.md)
 
-[Agent instructions](SKILL.md) · [Editing guide](references/direction.md) · [Shot format](references/format.md) · [Timing notes](references/measurements.md) · [Clips](assets/clips) · [Still index](references/stills.tsv)
+### Three ways to fill 15 seconds
+
+| Short line | Density | Axis shift |
+| :---: | :---: | :---: |
+| [<img width="300" alt="EP03 · Short line" src="assets/previews/ep03-full.gif">](assets/previews/ep03-full.gif) | [<img width="300" alt="EP06 · Density" src="assets/previews/ep06-full.gif">](assets/previews/ep06-full.gif) | [<img width="300" alt="EP13 · Axis shift" src="assets/previews/ep13-full.gif">](assets/previews/ep13-full.gif) |
+| [EP03](assets/clips/EP03.mp4) · 25 shots · 15.02 s | [EP06](assets/clips/EP06.mp4) · 25 shots · 15.02 s | [EP13](assets/clips/EP13.mp4) · 25 shots · 15.02 s |
+
+### From 42 shots to two
+
+| Rapid singles | 2-frame crop | Large type |
+| :---: | :---: | :---: |
+| [<img width="300" alt="EP02 · Rapid singles" src="assets/previews/ep02-full.gif">](assets/previews/ep02-full.gif) | [<img width="300" alt="EP14 · 2-frame crop" src="assets/previews/ep14-full.gif">](assets/previews/ep14-full.gif) | [<img width="300" alt="EP15 · Large type" src="assets/previews/ep15-full.gif">](assets/previews/ep15-full.gif) |
+| [EP02](assets/clips/EP02.mp4) · 42 shots · 13.01 s | [EP14](assets/clips/EP14.mp4) · 6 shots · 5.01 s | [EP15](assets/clips/EP15.mp4) · 2 shots · 2.00 s |
+
+All seven GIFs preserve the full span of their clips. EP15 shows the 48-frame text sequence. Its [363-frame action sequence](assets/clips/EP15m.mp4) is separate.
+
+## Motion within the frame
+
+| Typing | Title reveal | Mirrors |
+| :---: | :---: | :---: |
+| [![Typing](assets/gallery/E04-10906-10947.gif)](assets/gallery/E04-10906-10947.gif) | [![Title reveal](assets/gallery/E06-5245-5341.gif)](assets/gallery/E06-5245-5341.gif) | [![Mirrors](assets/gallery/E11-13203-13374.gif)](assets/gallery/E11-13203-13374.gif) |
+| [E04 · 10906–10947](study/samples/E04-10906-10947.mp4) | [E06 · 5245–5341](study/samples/E06-5245-5341.mp4) | [E11 · 13203–13374](study/samples/E11-13203-13374.mp4) |
+| The left edge holds as the suffix changes. | White shapes part around the title. | Follow one hexagon as its texture changes. |
+
+Episode frames start at zero and exclude the end frame. See also [inversion](study/samples/E01-383-445.mp4), [diagrams](study/samples/E03-21372-21426.mp4), [volume bars](study/samples/E04-27517-27541.mp4) and [radial motion](study/samples/E05-12191-12336.mp4).
+
+## Frame studies　 /　 Shape, space and color
+
+Each row compares separate shots. Look up the frame numbers in the study library. These are visual pairings, not consecutive edits.
+
+| Contour | Repetition | Focus |
+| :---: | :---: | :---: |
+| [![Spiral stairs](assets/gallery/e01-f2471.jpg)](assets/gallery/e01-f2471.jpg)<br>Spiral stairs · E01 F2471 | [![Clock](assets/gallery/e09-f14167.jpg)](assets/gallery/e09-f14167.jpg)<br>Clock · E09 F14167 | [![Dial](assets/gallery/e14-f10243.jpg)](assets/gallery/e14-f10243.jpg)<br>Dial · E14 F10243 |
+| [![Object outline](assets/gallery/e02-f2407.jpg)](assets/gallery/e02-f2407.jpg)<br>Object outline · E02 F2407 | [![Repetition](assets/gallery/e02-f2998.jpg)](assets/gallery/e02-f2998.jpg)<br>Repetition · E02 F2998 | [![Eye symbol](assets/gallery/e02-f29327.jpg)](assets/gallery/e02-f29327.jpg)<br>Eye symbol · E02 F29327 |
+| [![Distant silhouette](assets/gallery/e01-f688.jpg)](assets/gallery/e01-f688.jpg)<br>Distant silhouette · E01 F688 | [![Figures against a grid](assets/gallery/e03-f7745.jpg)](assets/gallery/e03-f7745.jpg)<br>Figures against a grid · E03 F7745 | [![Backlit doorway](assets/gallery/e08-f27081.jpg)](assets/gallery/e08-f27081.jpg)<br>Backlit doorway · E08 F27081 |
+| [![Vertical bamboo](assets/gallery/e09-f4387.jpg)](assets/gallery/e09-f4387.jpg)<br>Vertical bamboo · E09 F4387 | [![Horizontal red lines](assets/gallery/e11-f33882.jpg)](assets/gallery/e11-f33882.jpg)<br>Horizontal red lines · E11 F33882 | [![Diagonal shadows](assets/gallery/e14-f27179.jpg)](assets/gallery/e14-f27179.jpg)<br>Diagonal shadows · E14 F27179 |
+
+Try aligning the centers of the stairs, clock and dial. Pick the point the eye should hold, then choose the beat that changes the object. [See the match-cut notes](references/techniques.md).
+
+## Typography　 /　 One phrase, four states
+
+| 0001 | 0002 | 0003 | 0004 |
+| :---: | :---: | :---: | :---: |
+| [![0001](assets/gallery/card-0001.jpg)](assets/stills/0001.png) | [![0002](assets/gallery/card-0002.jpg)](assets/stills/0002.png) | [![0003](assets/gallery/card-0003.jpg)](assets/stills/0003.png) | [![0004](assets/gallery/card-0004.jpg)](assets/stills/0004.png) |
+
+| Staggered columns | Single character | Type as a shape |
+| :---: | :---: | :---: |
+| [![Staggered columns](assets/gallery/card-0052.jpg)](assets/stills/0052.png) | [![Single character](assets/gallery/card-0221.jpg)](assets/stills/0221.png) | [![Type as a shape](assets/gallery/card-0266.jpg)](assets/stills/0266.png) |
+
+Select a card for the full PNG. The [still collection](references/stills.tsv) has its own numbering, independent of episode frames.
 
 ## From live action to type
 
-[Study library](study/README.md) · [Scene analysis and credits](references/scene.md) · [24 techniques](references/techniques.md) (Chinese)
+[Study library](study/README.md)　 ·　 [Scene analysis and credits](references/scene.md)　 ·　 [Editing guide](references/direction.md) (Chinese)
 
 Open `study/index.html` locally after cloning. Browse 20,643 previews from 15 episodes, 1,259 indexed ranges, 46 guided comparisons and seven silent clips. Try EP04 at F10906. Extract indexed frames or ranges from a matching local episode with `scripts/restore.py`.
 
@@ -24,18 +75,9 @@ The scene exercises draw on 首蛞蝓, [我把物语系列带进了现实](https
 
 [![Study browser · EP01](study/preview.jpg)](study/README.md)
 
-## Three more full sequences
-
-Each GIF runs from the first frame to the final title. Select an animation to enlarge it or an episode number to open the source clip. These sequences contain rapid flashes.
-
-| EP13 · Rows and columns | EP06 · Long and short lines | EP14 · Two-frame close-up |
-|:---:|:---:|:---:|
-| [![Full episode 13 sequence with alternating rows and columns](assets/previews/ep13-full.gif)](assets/previews/ep13-full.gif) | [![Full episode 6 sequence with dense paragraphs and short phrases](assets/previews/ep06-full.gif)](assets/previews/ep06-full.gif) | [![Full episode 14 sequence with a two-frame close-up and a title hold](assets/previews/ep14-full.gif)](assets/previews/ep14-full.gif) |
-| [EP13](assets/clips/EP13.mp4) · 25 shots · 15.02 s | [EP06](assets/clips/EP06.mp4) · 25 shots · 15.02 s | [EP14](assets/clips/EP14.mp4) · 6 shots · 5.01 s |
+## Install the skill
 
 > Use $monogatari-cuts to set my text to all 25 shots of EP09. Alternate rows and columns, accelerate into six single-character cuts, then hold the title. Leave subtitles off.
-
-## Install the skill
 
 Clone the complete repository into your agent’s skills directory. Keep the folder name `monogatari-cuts`. These commands use the Codex user directory on macOS or Linux and require Python 3.10 or later.
 
@@ -84,12 +126,6 @@ The default render adds no subtitles and writes no SRT. Even when an existing sh
 The legacy `--no-burn` option still means `--subtitles srt`. To reproduce the previous default, add `--subtitles burn`. Wordless shots always stay clear.
 
 ## Browse the reference library
-
-| Staggered columns | Single character | Type as a shape |
-|:---:|:---:|:---:|
-| [![Still 0052](assets/stills/0052.png)](assets/stills/0052.png) | [![Still 0221](assets/stills/0221.png)](assets/stills/0221.png) | [![Still 0266](assets/stills/0266.png)](assets/stills/0266.png) |
-
-*Original reference frames from Bakemonogatari. The still index links each number to its source.*
 
 - [16 clips](references/clips.tsv) cover 5,907 frames in 477 indexed intervals. Boundaries in EP01 and EP15m are approximate where the action continues across frames. EP03 through EP13 share a cut pattern while sentence lengths and text density vary.
 - [14 original PNGs](assets/stills) cover 11 layouts. View 0001 through 0004 in order to see a phrase change character by character. The [full index](references/stills.tsv) lists 152 cards and 24 comparison images. Still numbers are independent of shot numbers.

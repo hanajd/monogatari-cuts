@@ -1,22 +1,73 @@
-# 物语快剪　Monogatari Cuts
+# ![Monogatari Cuts · 物语快剪](assets/gallery/cover.svg)
 
-[English](README.md) · **简体中文**
+[English](README.md)　/　**简体中文**　 ·　 [研习室](study/README.md)　 [24 种技法](references/techniques.md)　 [安装](#接入-agent)　 [分镜格式](references/format.md)　 [Agent 指南](SKILL.md)
+
+**从《化物语》的原镜头学剪辑。** 逐帧看一句话怎样拆成 25 镜，也可以把自己的文案排成字卡、快剪片头或无字间奏。默认保留原文，可选外挂或烧录中文字幕。
 
 ## 《化物语》原版快剪预览
 
-**第 9 话完整开场** · 25 镜 · 15.02 秒 · 含快速闪烁
+**第 9 话　｜　25 镜 · 15.02 秒**　先看横竖换排，再数连续出现的六个单字。最后一张片名卡留了多久？
 
-![第 9 话完整快剪，从首句、横竖换排到六张单字连切、署名与片名定格](assets/previews/ep09-full.gif)
+> 下方动图含快速闪烁，部分画面涉及剧情。点击动图可放大，点击话数可打开 MP4。
 
-[查看完整 GIF](https://raw.githubusercontent.com/hanajd/monogatari-cuts/main/assets/previews/ep09-full.gif) · [原片 MP4](assets/clips/EP09.mp4)
+<p align="center"><a href="assets/previews/ep09-full.gif"><img width="640" src="assets/previews/ep09-full.gif" alt="第 9 话完整 25 镜"></a></p>
 
-给能读 `SKILL.md`、执行本地命令的 Agent。输入一个主题或一段文字，制作高密度快剪片头、独立文字卡和无字动作间奏。默认只显示卡面原文，保留原有留白。需要中文字幕时，可选择外挂或烧录，字幕与字卡共用一条逐帧时间轴。
+[第 9 话 MP4](assets/clips/EP09.mp4)　 ·　 [逐镜帧表](references/reference-cuts.tsv)　 ·　 [镜长与字数](references/measurements.md)
 
-[Agent 入口](SKILL.md)　[剪辑手册](references/direction.md)　[分镜格式](references/format.md)　[镜长与字数](references/measurements.md)　[切片目录](assets/clips)　[静帧索引](references/stills.tsv)
+### 同样 15 秒，文字怎么排？
+
+| 短句起笔 | 长段与短句 | 横竖换排 |
+| :---: | :---: | :---: |
+| [<img width="300" alt="EP03 · 短句起笔" src="assets/previews/ep03-full.gif">](assets/previews/ep03-full.gif) | [<img width="300" alt="EP06 · 长段与短句" src="assets/previews/ep06-full.gif">](assets/previews/ep06-full.gif) | [<img width="300" alt="EP13 · 横竖换排" src="assets/previews/ep13-full.gif">](assets/previews/ep13-full.gif) |
+| [EP03](assets/clips/EP03.mp4) · 25 镜 · 15.02 秒 | [EP06](assets/clips/EP06.mp4) · 25 镜 · 15.02 秒 | [EP13](assets/clips/EP13.mp4) · 25 镜 · 15.02 秒 |
+
+### 从 42 镜减到 2 镜
+
+| 单字连切 | 两帧字形特写 | 巨字与旁注 |
+| :---: | :---: | :---: |
+| [<img width="300" alt="EP02 · 单字连切" src="assets/previews/ep02-full.gif">](assets/previews/ep02-full.gif) | [<img width="300" alt="EP14 · 两帧字形特写" src="assets/previews/ep14-full.gif">](assets/previews/ep14-full.gif) | [<img width="300" alt="EP15 · 巨字与旁注" src="assets/previews/ep15-full.gif">](assets/previews/ep15-full.gif) |
+| [EP02](assets/clips/EP02.mp4) · 42 镜 · 13.01 秒 | [EP14](assets/clips/EP14.mp4) · 6 镜 · 5.01 秒 | [EP15](assets/clips/EP15.mp4) · 2 镜 · 2.00 秒 |
+
+七段动图都保留了对应切片的首尾。第 15 话此处展示的是 48 帧字卡段，另有一段 [363 帧动作切片](assets/clips/EP15m.mp4)。
+
+## 镜内运动　/　不换镜也有节奏
+
+| 组字与确认 | 喷溅揭题 | 万花筒取样 |
+| :---: | :---: | :---: |
+| [![组字与确认](assets/gallery/E04-10906-10947.gif)](assets/gallery/E04-10906-10947.gif) | [![喷溅揭题](assets/gallery/E06-5245-5341.gif)](assets/gallery/E06-5245-5341.gif) | [![万花筒取样](assets/gallery/E11-13203-13374.gif)](assets/gallery/E11-13203-13374.gif) |
+| [E04 · 10906–10947](study/samples/E04-10906-10947.mp4) | [E06 · 5245–5341](study/samples/E06-5245-5341.mp4) | [E11 · 13203–13374](study/samples/E11-13203-13374.mp4) |
+| 左端不动，只替换组字区。 | 白形散开，题字留在中央。 | 盯住六边形，看内部纹理刷新。 |
+
+上表按原集从第 0 帧计，止帧不含。再看 [反色连卡](study/samples/E01-383-445.mp4) · [图解拆句](study/samples/E03-21372-21426.mp4) · [音量递减](study/samples/E04-27517-27541.mp4) · [放射环](study/samples/E05-12191-12336.mp4)。
+
+## 原画面对照　/　形状、空间与色彩
+
+每行是一组跨镜对照。这里的帧号可在研习室检索，图片顺序不代表原片的剪接顺序。
+
+| 看轮廓 | 看重复 | 看落点 |
+| :---: | :---: | :---: |
+| [![旋梯](assets/gallery/e01-f2471.jpg)](assets/gallery/e01-f2471.jpg)<br>旋梯 · E01 F2471 | [![时钟](assets/gallery/e09-f14167.jpg)](assets/gallery/e09-f14167.jpg)<br>时钟 · E09 F14167 | [![拨盘](assets/gallery/e14-f10243.jpg)](assets/gallery/e14-f10243.jpg)<br>拨盘 · E14 F10243 |
+| [![道具轮廓](assets/gallery/e02-f2407.jpg)](assets/gallery/e02-f2407.jpg)<br>道具轮廓 · E02 F2407 | [![重复排列](assets/gallery/e02-f2998.jpg)](assets/gallery/e02-f2998.jpg)<br>重复排列 · E02 F2998 | [![眼睛图标](assets/gallery/e02-f29327.jpg)](assets/gallery/e02-f29327.jpg)<br>眼睛图标 · E02 F29327 |
+| [![远景剪影](assets/gallery/e01-f688.jpg)](assets/gallery/e01-f688.jpg)<br>远景剪影 · E01 F688 | [![网格中的人](assets/gallery/e03-f7745.jpg)](assets/gallery/e03-f7745.jpg)<br>网格中的人 · E03 F7745 | [![门缝逆光](assets/gallery/e08-f27081.jpg)](assets/gallery/e08-f27081.jpg)<br>门缝逆光 · E08 F27081 |
+| [![竹林竖线](assets/gallery/e09-f4387.jpg)](assets/gallery/e09-f4387.jpg)<br>竹林竖线 · E09 F4387 | [![红色横线](assets/gallery/e11-f33882.jpg)](assets/gallery/e11-f33882.jpg)<br>红色横线 · E11 F33882 | [![斜格投影](assets/gallery/e14-f27179.jpg)](assets/gallery/e14-f27179.jpg)<br>斜格投影 · E14 F27179 |
+
+试着把旋梯、时钟和拨盘的圆心叠在一起。要把三者剪成一组，先决定让观众的眼睛停在哪里，再决定哪一拍换物件。 [查看形状匹配切](references/techniques.md)
+
+## 字卡原图　/　同一句话的四次变化
+
+| 0001 | 0002 | 0003 | 0004 |
+| :---: | :---: | :---: | :---: |
+| [![0001](assets/gallery/card-0001.jpg)](assets/stills/0001.png) | [![0002](assets/gallery/card-0002.jpg)](assets/stills/0002.png) | [![0003](assets/gallery/card-0003.jpg)](assets/stills/0003.png) | [![0004](assets/gallery/card-0004.jpg)](assets/stills/0004.png) |
+
+| 多列与阶梯 | 单字与词条 | 文字构成图形 |
+| :---: | :---: | :---: |
+| [![多列与阶梯](assets/gallery/card-0052.jpg)](assets/stills/0052.png) | [![单字与词条](assets/gallery/card-0221.jpg)](assets/stills/0221.png) | [![文字构成图形](assets/gallery/card-0266.jpg)](assets/stills/0266.png) |
+
+点击字卡打开原尺寸 PNG。编号来自[独立静帧索引](references/stills.tsv)，与原集帧号分开。
 
 ## 从实景到字卡
 
-[进入镜头研习室](study/README.md) · [逐段拆解与分镜练习](references/scene.md) · [24 种手法](references/techniques.md)
+[进入镜头研习室](study/README.md)　 ·　 [逐段拆解与分镜练习](references/scene.md)　 ·　 [剪辑手册](references/direction.md)
 
 15 集，20,643 张可浏览预览、1,259 段剪辑索引、46 组选读和 7 段无声短片。下载后打开 `study/index.html`。从第 4 集 F10906 看组字，或搜索“局部强调色”。索引可配合同版片源按帧还原。
 
@@ -24,18 +75,9 @@
 
 [![镜头研习室 · 第 1 集反色连卡](study/preview.jpg)](study/README.md)
 
-## 更多完整快剪
-
-每段都从第一帧播到片名定格。点击动图放大，点击话数查看原始切片。以下动图含快速闪烁。
-
-| 第 13 话 · 横竖换排 | 第 6 话 · 长段与短句 | 第 14 话 · 两帧字形特写 |
-|:---:|:---:|:---:|
-| [![第 13 话完整快剪，横排与竖排交替](assets/previews/ep13-full.gif)](assets/previews/ep13-full.gif) | [![第 6 话完整快剪，长段与短句交替](assets/previews/ep06-full.gif)](assets/previews/ep06-full.gif) | [![第 14 话完整快剪，保留两帧字形特写和片名定格](assets/previews/ep14-full.gif)](assets/previews/ep14-full.gif) |
-| [第 13 话](assets/clips/EP13.mp4) · 25 镜 · 15.02 秒 | [第 6 话](assets/clips/EP06.mp4) · 25 镜 · 15.02 秒 | [第 14 话](assets/clips/EP14.mp4) · 6 镜 · 5.01 秒 |
+## 接入 Agent
 
 > 用 $monogatari-cuts 按第 9 话完整 25 镜的节奏排我的文案。横竖交替，逐步加速到六张单字连切，最后定格在片名。保持无字幕。
-
-## 接入 Agent
 
 将整个仓库克隆到 Agent 的技能目录，保留目录名 `monogatari-cuts`。以 macOS 或 Linux 下的 Codex 用户目录为例，使用 Python 3.10 或更新版本。
 
@@ -84,12 +126,6 @@ python scripts/cut.py plan.json -o out/film
 旧命令中的 `--no-burn` 仍等同于 `--subtitles srt`。要恢复旧版默认的烧录效果，请加 `--subtitles burn`。无字镜始终不显示字幕。
 
 ## 查看原始素材
-
-| 多列与阶梯 | 单字与词条 | 文字构成图形 |
-|:---:|:---:|:---:|
-| [![原图 0052](assets/stills/0052.png)](assets/stills/0052.png) | [![原图 0221](assets/stills/0221.png)](assets/stills/0221.png) | [![原图 0266](assets/stills/0266.png)](assets/stills/0266.png) |
-
-*上图均为《化物语》原始参考静帧。对应编号可在索引中查到原图来源。*
 
 - [16 段切片](references/clips.tsv)共 5,907 帧。逐镜表有 477 个参考区间。EP01 和 EP15m 含动作，自动检测的边界可能有偏差。EP03 至 EP13 共享切点，句长和画面密度随内容变化。
 - [14 张原始 PNG](assets/stills)覆盖 11 种字卡构图，其中 0001 至 0004 可连看逐字改写。[完整索引](references/stills.tsv)共 176 张，含 152 张字卡和 24 张对照图。静帧编号独立于切片镜号。
