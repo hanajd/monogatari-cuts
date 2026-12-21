@@ -1,6 +1,6 @@
 ---
 name: monogatari-cuts
-description: 按《化物语》的原始切片和字卡研究镜长与版式，制作原创物语风格的快剪开场、日文竖排或横排文字卡、可选逐卡中文字幕、间奏和副歌道具动画。适用于 Monogatari / Bakemonogatari kinetic typography, intertitles, cold opens and motion inserts. 可输出可改 JSON、逐卡 PNG、校样、帧表、SRT 与 MP4。
+description: 检索物语风镜头、规划实拍画面的色彩与文字分层，按《化物语》的原始切片和字卡研究镜长与版式，制作原创物语风格的快剪开场、日文竖排或横排文字卡、可选逐卡中文字幕、间奏和副歌道具动画。适用于 Monogatari / Bakemonogatari kinetic typography, intertitles, cold opens and motion inserts. 可输出可改 JSON、逐卡 PNG、校样、帧表、SRT 与 MP4。
 ---
 
 # 物语快剪
@@ -12,6 +12,12 @@ description: 按《化物语》的原始切片和字卡研究镜长与版式，�
 保留卡面原文、读音与设计中的旁注。默认不添加译文，不留字幕区，也不输出 SRT。即使分镜已有 `zh`，也沿用无字幕版式。不要把译文改塞进主文或旁注。
 
 仅在用户提出字幕需求时填写逐卡 `zh`。指定外挂或未指定呈现方式时用 `--subtitles srt`，保留干净的画面。明确要求把字幕放进画面时用 `--subtitles burn`。校样和成片使用相同选项。
+
+## 从场景到文字
+
+新设计先读[画面处理与逐段出处](references/scene.md)。参考首蛞蝓《我把物语系列带进了现实》中的场景简化与再构成。用一句话写清叙事变化，找出消失点、主轮廓和干扰。把环境并成少量色面，沿留下的结构放入能补充含义的字或几何形。画出撤掉原物后仍能认出空间的关键帧，再选镜长。纯文字可用行距、字重和留白承担空间。实拍合成另用图层与遮罩工具，当前渲染器只实现分镜格式已列出的版式和动作。
+
+用[研习室](study/README.md)查原集帧号，按[技法索引](references/techniques.md)挑不同段落的原例。先看锚点在切前切后是否稳定，再判断动作或反色是否需要切镜。自动标记仅作候选。若涉及同卡累加翻译，区分确认文字与暂态字符，参见[逐帧检查](references/checks.md)，另行维护前缀时间表。默认字幕策略不变。
 
 ## 先选镜头任务
 

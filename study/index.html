@@ -1,0 +1,80 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>化物语　镜头研习室</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f4ec;color:#232427;font:16px/1.65 system-ui;border-top:7px solid #a4242d}
+header,main,nav{padding:18px 5vw}header{background:linear-gradient(110deg,#faf7f0,#eee8db)}
+h1,h2,strong{font-family:"Songti SC",serif;letter-spacing:.11em;margin:0}h1{font-size:clamp(28px,5vw,56px)}
+b,a,small{color:#9a2430}small,code{font:14px/1.6 monospace}nav{border-block:1px solid #cfc8bb;background:#f7f4ec;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+button,select,input{font:inherit;color:inherit;background:transparent;border:1px solid #c3bcae;padding:5px 12px;cursor:pointer}input{cursor:text;width:12em;max-width:100%}button:hover,button[aria-pressed=true]{background:#992130;color:white}button:disabled{opacity:.38}
+section{margin-bottom:32px}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,232px),1fr));gap:16px}
+.card{padding:0;text-align:left;overflow:hidden;border:0;border-bottom:1px solid #c8c3ba}.art{display:block;aspect-ratio:16/9;background-size:1000% 1000%;background-color:#ddd}
+label{display:block;font-size:14px;padding:6px 0;pointer-events:none}dialog{max-width:min(94vw,880px);background:#faf7f0;border:0;padding:20px}dialog::backdrop{background:#151419d9}
+#close{float:right}video{width:100%;max-height:56vh;background:#111}code{display:block;overflow-wrap:anywhere;background:#ebe5da;padding:8px;margin:8px 0}#detail .art{max-width:640px;margin:auto}#count{margin-left:auto}
+</style>
+<header><small>BAKEMONOGATARI　 /　01 — 15</small><h1>化物语　镜头研习室</h1>
+46 组选读　·　20,643 张预览　·　1,259 段索引　·　7 段无声短片
+<br>含剧透、暴力画面和快速闪烁。短片需手动播放。候选标签含动作与曝光变化，逐帧核对后再判断切点。
+<br><a href="https://www.bilibili.com/video/BV1YV1vznEtL/">画面处理参考 · 首蛞蝓《我把物语系列带进了现实》</a>　<a href="https://github.com/hanajd/monogatari-cuts/blob/main/references/scene.md">分镜练习与引用说明</a></header>
+<nav><button id="g">选读</button><button id="f">静帧</button><button id="c">剪辑索引</button><button id="s">精选短片</button>
+<select id="ep" aria-label="集数"><option value="0">全部集数</option></select>
+<input id="query" type="search" placeholder="手法或 F10906" aria-label="搜索手法或帧号">
+<small id="count"></small><button id="prev">上一页</button><button id="next">下一页</button></nav>
+<main></main><dialog><button id="close">关闭 ×</button><div id="detail"></div></dialog>
+<script src="frames.js"></script><script src="ranges.js"></script><script src="groups.js"></script><script src="samples.js"></script>
+<script>
+const $=id=>document.getElementById(id), main=document.querySelector('main'), dlg=document.querySelector('dialog')
+const pad=n=>String(n).padStart(2,'0'), fps=24000/1001
+const at=n=>pad(Math.floor(n/fps/60))+':'+(n/fps%60).toFixed(3).padStart(6,'0')
+const names=['反色连卡','关系图解','组合输入','音量递减','放射环','喷溅揭题','万花筒']
+let mode='g',page=0
+for(let i=1;i<=15;i++)$('ep').add(new Option('第 '+pad(i)+' 集',i))
+function art(k){
+ const n=k%100, file=String(Math.floor(k/100)).padStart(3,'0')
+ return '<span class="art" style="background-image:url(atlas/'+file+'.webp);background-position:'+n%10*100/9+'% '+Math.floor(n/10)*100/9+'%"></span>'
+}
+function card(k,text,kind='f',idx=k){
+ const [i,a]=frames[k]
+ return '<button class="card" onclick="show(\''+kind+'\','+idx+')">'+art(k)+'<label>E'+pad(i)+'　'+at(a)+'　F'+a+'<br>'+text+'</label></button>'
+}
+function draw(){
+ for(const key of 'gfcs')$(key).setAttribute('aria-pressed',key===mode)
+ const data={g:groups,f:frames,c:ranges,s:samples}[mode], q=$('query').value.trim(), ep=+$('ep').value
+ const ids=data.map((r,j)=>j).filter(j=>{
+  const r=data[j]
+  if(ep&&r[0]!==ep)return false
+  if(/^f\d+$/i.test(q)){
+   const n=+q.slice(1)
+   return mode==='g'?r[2].some(k=>frames[k][1]===n):mode==='f'?r[1]===n:r[1]<=n&&n<r[2]
+  }
+  return (mode==='s'?names[j]:r.join(' ')).includes(q)
+ })
+ const size=mode==='g'?4:36, pages=Math.max(1,Math.ceil(ids.length/size))
+ page=Math.max(0,Math.min(page,pages-1))
+ $('prev').disabled=!page;$('next').disabled=page+1>=pages
+ $('count').textContent=ids.length+' 项　'+(page+1)+' / '+pages
+ main.className=mode==='g'?'':'grid'
+ main.innerHTML=ids.slice(page*size,(page+1)*size).map(j=>{
+  const r=data[j], [i,a,b,t,l]=r
+  if(mode==='g')return '<section><h2><b>'+pad(j+1)+'</b>　'+a+'　<small>E'+pad(i)+'</small></h2><p>'+t+'</p><div class="grid">'+b.map(k=>card(k,frames[k][2].split('/')[0])).join('')+'</div></section>'
+  if(mode==='f')return card(j,b)
+  const k=mode==='s'?frames.findIndex(x=>x[0]===i&&x[1]===a):l
+  return card(k,(mode==='s'?'▶ '+names[j]:t)+' · ['+a+', '+b+')',mode,j)
+ }).join('')||'没有匹配项。试试切换到静帧或清空筛选。'
+}
+function show(kind,j){
+ const [i,a,b,t,l,h]={f:frames,c:ranges,s:samples}[kind][j]
+ const info='E'+pad(i)+'　F'+a+(kind==='f'?'':' — F'+b+'（不含）')+'　'+at(a)
+ const cmd='python3 scripts/restore.py "E'+pad(i)+'.mp4" --ep '+i+' --frame '+a+(kind==='c'?' --stop '+b:'')
+ $('detail').innerHTML='<p>'+info+'</p>'+(kind==='s'?'<video controls playsinline src="samples/'+t+'"></video>'+names[j]+' · <a href="samples/'+t+'">MP4 ↗</a>':
+ (kind==='f'?art(j)+b:t)+'<p>在仓库根目录运行，替换为本地同版片源。输出到 out 目录。</p><code>'+cmd+'</code>'+
+ (kind==='c'?'<div class="grid">'+frames.slice(l,h).map((x,n)=>card(l+n,x[2].split('/')[0])).join('')+'</div>':''))
+ if(!dlg.open)dlg.showModal()
+ dlg.scrollTop=0
+}
+$('close').onclick=()=>dlg.close();dlg.onclose=()=>$('detail').replaceChildren()
+for(const key of 'gfcs')$(key).onclick=()=>{mode=key;page=0;draw()}
+$('query').oninput=$('ep').onchange=()=>{page=0;draw()}
+$('prev').onclick=()=>{page--;draw()};$('next').onclick=()=>{page++;draw()}
+draw()
+</script></html>

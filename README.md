@@ -14,6 +14,16 @@ Turn a short passage into a rapid opening sequence, a single title card, or a wo
 
 [Agent instructions](SKILL.md) · [Editing guide](references/direction.md) · [Shot format](references/format.md) · [Timing notes](references/measurements.md) · [Clips](assets/clips) · [Still index](references/stills.tsv)
 
+## From live action to type
+
+[Study library](study/README.md) · [Scene analysis and credits](references/scene.md) · [24 techniques](references/techniques.md) (Chinese)
+
+Open `study/index.html` locally after cloning. Browse 20,643 previews from 15 episodes, 1,259 indexed ranges, 46 guided comparisons and seven silent clips. Try EP04 at F10906. Extract indexed frames or ranges from a matching local episode with `scripts/restore.py`.
+
+The scene exercises draw on 首蛞蝓, [我把物语系列带进了现实](https://www.bilibili.com/video/BV1YV1vznEtL/) (Bilibili, 1 December 2026). The notes separate the creator’s point about simplifying and rebuilding space from our shot observations and exercises. The library images and clips come from *Bakemonogatari* itself.
+
+[![Study browser · EP01](study/preview.jpg)](study/README.md)
+
 ## Three more full sequences
 
 Each GIF runs from the first frame to the final title. Select an animation to enlarge it or an episode number to open the source clip. These sequences contain rapid flashes.

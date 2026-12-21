@@ -14,6 +14,16 @@
 
 [Agent 入口](SKILL.md)　[剪辑手册](references/direction.md)　[分镜格式](references/format.md)　[镜长与字数](references/measurements.md)　[切片目录](assets/clips)　[静帧索引](references/stills.tsv)
 
+## 从实景到字卡
+
+[进入镜头研习室](study/README.md) · [逐段拆解与分镜练习](references/scene.md) · [24 种手法](references/techniques.md)
+
+15 集，20,643 张可浏览预览、1,259 段剪辑索引、46 组选读和 7 段无声短片。下载后打开 `study/index.html`。从第 4 集 F10906 看组字，或搜索“局部强调色”。索引可配合同版片源按帧还原。
+
+画面处理参考首蛞蝓的视频[《我把物语系列带进了现实》](https://www.bilibili.com/video/BV1YV1vznEtL/)（哔哩哔哩，2026-12-01）。从场景里减去干扰，再用文字和几何形重建空间。上方拆解按时间码区分作者观点、画面观察与项目练习。图集与短片另取自《化物语》动画。
+
+[![镜头研习室 · 第 1 集反色连卡](study/preview.jpg)](study/README.md)
+
 ## 更多完整快剪
 
 每段都从第一帧播到片名定格。点击动图放大，点击话数查看原始切片。以下动图含快速闪烁。
