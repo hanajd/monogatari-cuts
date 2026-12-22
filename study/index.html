@@ -11,11 +11,17 @@ section{margin-bottom:32px}.grid{display:grid;grid-template-columns:repeat(auto-
 .card{padding:0;text-align:left;overflow:hidden;border:0;border-bottom:1px solid #c8c3ba}.art{display:block;aspect-ratio:16/9;background-size:1000% 1000%;background-color:#ddd}
 label{display:block;font-size:14px;padding:6px 0;pointer-events:none}dialog{max-width:min(94vw,880px);background:#faf7f0;border:0;padding:20px}dialog::backdrop{background:#151419d9}
 #close{float:right}video{width:100%;max-height:56vh;background:#111}code{display:block;overflow-wrap:anywhere;background:#ebe5da;padding:8px;margin:8px 0}#detail .art{max-width:640px;margin:auto}#count{margin-left:auto}
+#detail img{display:block;max-width:100%;max-height:60vh;margin:0 auto 10px}
+#detail button{margin:4px 6px 6px 0}#detail{overflow-wrap:anywhere}
+details{margin-top:10px}summary{cursor:pointer;color:#982134}input[type=file]{width:min(100%,320px)}
 </style>
 <header><small>BAKEMONOGATARI　 /　01 — 15</small><h1>化物语　镜头研习室</h1>
 46 组选读　·　20,643 张预览　·　1,259 段索引　·　7 段无声短片
 <br>含剧透、暴力画面和快速闪烁。短片需手动播放。候选标签含动作与曝光变化，逐帧核对后再判断切点。
-<br><a href="https://www.bilibili.com/video/BV1YV1vznEtL/">画面处理参考 · 首蛞蝓《我把物语系列带进了现实》</a>　<a href="https://github.com/hanajd/monogatari-cuts/blob/main/references/scene.md">分镜练习与引用说明</a></header>
+<br><a href="https://www.bilibili.com/video/BV1YV1vznEtL/">画面处理参考 · 首蛞蝓《我把物语系列带进了现实》</a>　<a href="https://github.com/hanajd/monogatari-cuts/blob/main/references/scene.md">分镜练习与引用说明</a><details><summary>连接本地原图和视频</summary>
+选择解压后的 Monogatari-Cuts 或 out 目录。仅在本页匹配文件，媒体不会上传。关闭页面后需重新选择。<br>
+<input type="file" id="folder" webkitdirectory multiple aria-label="选择素材目录">
+<button id="detach" hidden>断开</button> <small role="status" id="status">未连接，显示内置预览</small></details></header>
 <nav><button id="g">选读</button><button id="f">静帧</button><button id="c">剪辑索引</button><button id="s">精选短片</button>
 <select id="ep" aria-label="集数"><option value="0">全部集数</option></select>
 <input id="query" type="search" placeholder="手法或 F10906" aria-label="搜索手法或帧号">
@@ -25,7 +31,7 @@ label{display:block;font-size:14px;padding:6px 0;pointer-events:none}dialog{max-
 <script>
 const $=id=>document.getElementById(id), main=document.querySelector('main'), dlg=document.querySelector('dialog')
 const pad=n=>String(n).padStart(2,'0'), fps=24000/1001
-const at=n=>pad(Math.floor(n/fps/60))+':'+(n/fps%60).toFixed(3).padStart(6,'0')
+const at=n=>stamp(n).replace('-',':')
 const names=['反色连卡','关系图解','组合输入','音量递减','放射环','喷溅揭题','万花筒']
 let mode='g',page=0
 for(let i=1;i<=15;i++)$('ep').add(new Option('第 '+pad(i)+' 集',i))
@@ -35,7 +41,8 @@ function art(k){
 }
 function card(k,text,kind='f',idx=k){
  const [i,a]=frames[k]
- return '<button class="card" onclick="show(\''+kind+'\','+idx+')">'+art(k)+'<label>E'+pad(i)+'　'+at(a)+'　F'+a+'<br>'+text+'</label></button>'
+ const source = kind==='s' ? '' : localMedia.has(mediaKey(kind,...(kind==='f'?frames:ranges)[idx])) ? '● ' : ''
+ return '<button class="card" onclick="show(\''+kind+'\','+idx+')">'+art(k)+'<label>'+source+'E'+pad(i)+'　'+at(a)+'　F'+a+'<br>'+text+'</label></button>'
 }
 function draw(){
  for(const key of 'gfcs')$(key).setAttribute('aria-pressed',key===mode)
@@ -62,19 +69,19 @@ function draw(){
   return card(k,(mode==='s'?'▶ '+names[j]:t)+' · ['+a+', '+b+')',mode,j)
  }).join('')||'没有匹配项。试试切换到静帧或清空筛选。'
 }
-function show(kind,j){
+function show(kind,j,target){
  const [i,a,b,t,l,h]={f:frames,c:ranges,s:samples}[kind][j]
  const info='E'+pad(i)+'　F'+a+(kind==='f'?'':' — F'+b+'（不含）')+'　'+at(a)
  const cmd='python3 scripts/restore.py "E'+pad(i)+'.mp4" --ep '+i+' --frame '+a+(kind==='c'?' --stop '+b:'')
  $('detail').innerHTML='<p>'+info+'</p>'+(kind==='s'?'<video controls playsinline src="samples/'+t+'"></video>'+names[j]+' · <a href="samples/'+t+'">MP4 ↗</a>':
  (kind==='f'?art(j)+b:t)+'<p>在仓库根目录运行，替换为本地同版片源。输出到 out 目录。</p><code>'+cmd+'</code>'+
  (kind==='c'?'<div class="grid">'+frames.slice(l,h).map((x,n)=>card(l+n,x[2].split('/')[0])).join('')+'</div>':''))
+ linkedDetails(kind,j,target)
  if(!dlg.open)dlg.showModal()
  dlg.scrollTop=0
 }
-$('close').onclick=()=>dlg.close();dlg.onclose=()=>$('detail').replaceChildren()
+$('close').onclick=()=>dlg.close();dlg.onclose=()=>{clearMedia();$('detail').replaceChildren()}
 for(const key of 'gfcs')$(key).onclick=()=>{mode=key;page=0;draw()}
 $('query').oninput=$('ep').onchange=()=>{page=0;draw()}
 $('prev').onclick=()=>{page--;draw()};$('next').onclick=()=>{page++;draw()}
-draw()
-</script></html>
+</script><script src="local.js"></script><script>draw()</script></html>

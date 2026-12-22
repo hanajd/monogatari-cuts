@@ -67,6 +67,8 @@ Select a card for the full PNG. The [still collection](references/stills.tsv) ha
 
 ## From live action to type
 
+**Already have local media?** Open `study/index.html`, expand **连接本地原图和视频**, then choose the extracted folder. Open a still to jump into a matching clip. Files stay in your browser. [Check an offline collection](study/README.md#本地素材).
+
 [Study library](study/README.md)　 ·　 [Scene analysis and credits](references/scene.md)　 ·　 [Editing guide](references/direction.md) (Chinese)
 
 Open `study/index.html` locally after cloning. Browse 20,643 previews from 15 episodes, 1,259 indexed ranges, 46 guided comparisons and seven silent clips. Try EP04 at F10906. Extract indexed frames or ranges from a matching local episode with `scripts/restore.py`.
