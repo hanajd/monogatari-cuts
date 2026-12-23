@@ -4,6 +4,12 @@
 
 **Study the cuts in *Bakemonogatari*.** Follow a passage across 25 shots, then set your own writing as a title card, a rapid opening or a wordless interlude. Chinese subtitles are optional, as a separate track or burned in.
 
+## [Explore the visual atlas ↗](https://hanajd.github.io/monogatari-cuts/)
+
+Start with [the crab’s joints](https://hanajd.github.io/monogatari-cuts/study/#x01) or [the unfinished name](https://hanajd.github.io/monogatari-cuts/study/#x04). Pin up to four images, compare their contours and follow a cut back to its source. The Chinese-language atlas combines 1,218 annotated images, 490 readings across six series, the episode library and 335 ending-sequence regions.
+
+The [offline guide](study/README.md) explains source IDs and media attachment. The public viewer includes compact previews and links to the pinned screenshot collection. Full-resolution materials can stay on your computer.
+
 ## Original cuts from *Bakemonogatari*
 
 **EP09　 /　 25 shots · 15.02 s**　Watch the lines switch direction, then count six single characters. How long does the final title stay on screen?
@@ -67,11 +73,11 @@ Select a card for the full PNG. The [still collection](references/stills.tsv) ha
 
 ## From live action to type
 
-**Already have local media?** Open `study/index.html`, expand **连接本地原图和视频**, then choose the extracted folder. Open a still to jump into a matching clip. Files stay in your browser. [Check an offline collection](study/README.md#本地素材).
+**Already have local media?** Open `study/episodes.html`, expand **连接本地原图和视频**, then choose the extracted folder. Open a still to jump into a matching clip. Files stay in your browser. [Check an offline collection](study/README.md#本地素材).
 
 [Study library](study/README.md)　 ·　 [Scene analysis and credits](references/scene.md)　 ·　 [Editing guide](references/direction.md) (Chinese)
 
-Open `study/index.html` locally after cloning. Browse 20,643 previews from 15 episodes, 1,259 indexed ranges, 46 guided comparisons and seven silent clips. Try EP04 at F10906. Extract indexed frames or ranges from a matching local episode with `scripts/restore.py`.
+Open `study/episodes.html` locally after cloning. Browse 20,643 previews from 15 episodes, 1,259 indexed ranges, 46 guided comparisons and seven silent clips. Try EP04 at F10906. Extract indexed frames or ranges from a matching local episode with `scripts/restore.py`.
 
 The scene exercises draw on 首蛞蝓, [我把物语系列带进了现实](https://www.bilibili.com/video/BV1YV1vznEtL/) (Bilibili, 1 December 2026). The notes separate the creator’s point about simplifying and rebuilding space from our shot observations and exercises. The library images and clips come from *Bakemonogatari* itself.
 

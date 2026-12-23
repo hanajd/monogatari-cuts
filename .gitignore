@@ -4,3 +4,7 @@ __pycache__/
 .venv/
 out/
 .pytest_cache/
+
+# Optional local media overlays
+study/plates/
+study/private/
