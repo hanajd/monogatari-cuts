@@ -8,7 +8,9 @@
 
 从[字蟹的折点](https://hanajd.github.io/monogatari-cuts/study/#x01)、[还没打完的名字](https://hanajd.github.io/monogatari-cuts/study/#x04)或[片尾的圆环](https://hanajd.github.io/monogatari-cuts/study/#x08)开始，在图上点「＋」并排看两至四幅。可以搜索图号、帧号、手法和批注。
 
-1,218 张截图的观察笔记、六部作品中的 490 条选读、十五集静帧、快剪和 335 个片尾选区共用一个入口。[离线使用与编号说明](study/README.md)列出素材接入方法和核对范围。
+1,218 张截图的观察笔记、790 条作品选读、十五集静帧、快剪和 335 个片尾选区共用一个入口。
+
+[新片选读](https://hanajd.github.io/monogatari-cuts/study/#new)从 34 份片源中挑出 300 例。看[五行「ふ」如何盘成蛇](https://hanajd.github.io/monogatari-cuts/study/#M05:33379)，再看[一枚「木」如何拉远成一片字林](https://hanajd.github.io/monogatari-cuts/study/#D01:80044)。[16 组四格拆镜](https://hanajd.github.io/monogatari-cuts/study/#new/motion)逐格标出原片帧号，接入匹配的片段后可点击定位。[离线使用与编号说明](study/README.md)列出素材接入方法和核对范围。
 
 ## 《化物语》原版快剪预览
 

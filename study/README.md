@@ -9,12 +9,32 @@
 | 分册 | 编号示例 | 编目方式 |
 | --- | --- | --- |
 | 截图与批注 | `B0144`、`Z0015`、`C0001` | 《化物语》1,000 张、《伤物语》216 张、封面 2 张。176 张旧选样均在内。1,003 张文字卡与 333 张特殊构图重叠 120 张。 |
-| 六部选读 | `B02:25319` | 121 个来源，含 47 集正片、71 项特典、3 项总集篇。490 条选读是 45,161 个候选的子集。 |
+| 原六套选读 | `B02:25319` | 121 个来源，含 47 集正片、71 项特典、3 项总集篇。490 条选读是 45,161 个候选的子集。 |
+| 新片选读 | `D01:80044`、`M05:33379` | 27 集、1 部特别篇与 6 部连播合辑。公开版保留 300 条选读的预览及对应索引。 |
 | 分集与剪辑 | `E01F2242` | 20,643 张分集静帧，1,259 个左闭右开区间。默认零基帧号。 |
 | 快剪 | `EP01-001` | 16 个切片，477 段。片内帧号不能直接当成正片帧号。 |
 | 片尾 | `P01F50` | 7 首片尾曲，335 个选区。相同画面上各条红框分开保留。 |
 
-从 [10 组跨库对读](https://hanajd.github.io/monogatari-cuts/study/#home) 进入，也能按 10 条主题路线、25 组专题、46 组逐集选读、24 种剪辑、20 种构图和 8 则实景笔记阅读。组内顺序用于观察，剪辑顺序请看帧号与区间。
+从 [20 组跨库对读](https://hanajd.github.io/monogatari-cuts/study/#home) 进入，也能按 10 条主题路线、25 组专题、46 组逐集选读、24 种剪辑、20 种构图和 8 则实景笔记阅读。组内顺序用于观察，剪辑顺序请看帧号与区间。
+
+### 新片选读
+
+[300 条新增选读](https://hanajd.github.io/monogatari-cuts/study/#new)与原来的 490 条共用全库检索和并排看。公开版的 45,461 条候选索引已经包含这 790 条选读。全部编号都以相应版本的显示帧为准。观察描述可见的画面，制作建议是可尝试的练习。
+
+| 作品 | 片源编号 | 选读 | 从这里看 |
+| --- | --- | ---: | --- |
+| 终物语（上） | A01–A13 | 77 | [手指夹住透视字盒](https://hanajd.github.io/monogatari-cuts/study/#A03:3321) |
+| 花物语 | H01 | 21 | [跑道与行距](https://hanajd.github.io/monogatari-cuts/study/#H01:9973) |
+| 恋物语 | L01 | 21 | [「詐欺」骨牌](https://hanajd.github.io/monogatari-cuts/study/#L01:22785) |
+| 凭物语 | Y01 | 20 | [把字切成滑块](https://hanajd.github.io/monogatari-cuts/study/#Y01:63201) |
+| 历物语 | D01 | 25 | [历树的「木」与「森」](https://hanajd.github.io/monogatari-cuts/study/#D01:80044) |
+| 终物语（下） | W01 | 23 | [从字球外切到字球内](https://hanajd.github.io/monogatari-cuts/study/#W01:52068) |
+| 续·终物语 | X01 | 24 | [自行车和文字隧道](https://hanajd.github.io/monogatari-cuts/study/#X01:36646) |
+| 外传季与怪物季 | M01–M14、M65 | 89 | [红白字蛇](https://hanajd.github.io/monogatari-cuts/study/#M05:33379)与[残酷童话](https://hanajd.github.io/monogatari-cuts/study/#M65:4301) |
+
+《终物语》上篇把《扇公式》分为两集。M65 对应第 6.5 集。H、L、Y、D、W、X 使用 MovieMTBB 连播版时间轴，剪接与分集版有差异。《历物语》可按「历树」等章节名搜索。
+
+[四格拆镜](https://hanajd.github.io/monogatari-cuts/study/#new/motion)选了 16 组变化。格间距按动作取样，留意每格下的帧号。接入同名素材后，点击格子可在片段内定位，浏览器定位精度因解码器而异。想研究字是怎样移动的，可以先看[字行的视差](https://hanajd.github.io/monogatari-cuts/study/#x18)，再看[字蛇和字蟹的转折](https://hanajd.github.io/monogatari-cuts/study/#x11)。
 
 ### 如何看待对应关系
 
@@ -25,10 +45,10 @@
 在线图鉴提供精选缩略图，截图按需读取 [scillidan 的固定版本](https://github.com/scillidan/asset_screenshot-bakemonogatari/tree/2b80b94196c7de1c228ea56cb57b6492525693e2)，在「截图集」可停用。离线默认不读取远程图片。截图归原权利人。用已有素材时，点「连接素材」选择解压后的共同目录。文件只在当前标签页使用，允许分批连接。能识别下列文件。
 
 - 原名保留的 `bakemonogatari/`、`kizumonogatari/` PNG 和两张封面。
-- `图版/` 中以 b、n、c、q、p 开头的 WebP，以及 `实例/B02/F25319.jpg` 和同名 MP4。
+- `图版/` 中以 b、n、c、q、p 开头的 WebP，以及 `实例/B02/F25319.jpg`、`实例/D01/F80044.jpg` 等静帧和同名 MP4。
 - 下述分集静帧、剪辑与 `EP01.mp4` 等快剪切片。
 
-索引以普通 UTF-8 JSON 数组或对象保存在脚本的一次常量赋值中，支持无服务器离线打开。`catalogue.js` 是逐图批注、快剪、片尾框。`readings.js` 是对读、版本匹配和选读。`candidates.js` 按片源保存帧号、毫秒和特征位。`frames.js`、`ranges.js` 维持原分集顺序。分集放映室在 `study/episodes.html`，保留还原命令与静帧步进。
+索引以普通 UTF-8 JSON 数组或对象保存在脚本的一次常量赋值中，支持无服务器离线打开。`catalogue.js` 是逐图批注、快剪、片尾框。`readings.js` 是对读、版本匹配和选读。`candidates.js` 按片源保存帧号、毫秒和特征位。`supplement.js` 与 `supplement/` 存放增补条目和小图，原有图版编号保持不变。`frames.js`、`ranges.js` 维持原分集顺序。分集放映室在 `study/episodes.html`，保留还原命令与静帧步进。
 
 ## 本地素材
 

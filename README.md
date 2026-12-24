@@ -6,7 +6,9 @@
 
 ## [Explore the visual atlas ↗](https://hanajd.github.io/monogatari-cuts/)
 
-Start with [the crab’s joints](https://hanajd.github.io/monogatari-cuts/study/#x01) or [the unfinished name](https://hanajd.github.io/monogatari-cuts/study/#x04). Pin up to four images, compare their contours and follow a cut back to its source. The Chinese-language atlas combines 1,218 annotated images, 490 readings across six series, the episode library and 335 ending-sequence regions.
+Start with [the crab’s joints](https://hanajd.github.io/monogatari-cuts/study/#x01) or [the unfinished name](https://hanajd.github.io/monogatari-cuts/study/#x04). Pin up to four images, compare their contours and follow a cut back to its source. The Chinese-language atlas combines 1,218 annotated images, 790 close readings, the episode library and 335 ending-sequence regions.
+
+[Explore 300 new readings](https://hanajd.github.io/monogatari-cuts/study/#new) from 34 more sources. Follow [a snake made of kana](https://hanajd.github.io/monogatari-cuts/study/#M05:33379) around a bend or pull back from [one 木 to a forest of type](https://hanajd.github.io/monogatari-cuts/study/#D01:80044). The [16 four-frame studies](https://hanajd.github.io/monogatari-cuts/study/#new/motion) label the original frame numbers. Attach matching clips to seek to those frames.
 
 The [offline guide](study/README.md) explains source IDs and media attachment. The public viewer includes compact previews and links to the pinned screenshot collection. Full-resolution materials can stay on your computer.
 

@@ -156,3 +156,27 @@ video{display:block;width:100%;background:black;max-height:55vh}
  #tray{font-size:12px;padding:6px}#tray button{padding:4px 6px}
 }
 @media(max-width:400px){.grid.essays{grid-template-columns:1fr}.mark{font-size:17px}#compare{padding:6px}.heading h1{font-size:23px}}
+
+/* The inset strip uses the same image ratio as the study sheets. */
+.recent{display:flex;align-items:center;gap:24px;border-bottom:1px solid var(--hair);padding:18px 0;line-height:1.6}
+.recent b,.recent>span:last-child{color:var(--red)}
+.recent b{display:block;font-size:16px}
+.recent>span:last-child{margin-left:auto;font-size:14px}
+.recentPics{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;width:30%;max-width:360px}
+.shelf,.moments{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:18px 0 12px}
+.shelf button,.moments button{padding:0;background:none;border:none;text-align:left}
+.shelf .small{display:block;margin:7px 0 0;line-height:1.4}
+.shelf strong{font:600 19px/1.7 var(--serif)}
+.freshLinks{margin-top:1em}
+.sequence{border-top:1px solid var(--hair);margin-top:24px}
+.moments small,.moments b{display:block}
+.moments small{margin-top:5px;font:13px/1.7 var(--mono);color:var(--red)}
+.moments button.sel .plate{outline:2px solid var(--red);outline-offset:2px}
+@media(max-width:760px){
+ .shelf,.moments{grid-template-columns:1fr 1fr;gap:14px 10px}
+ .shelf strong{font-size:16px}
+ .recent{gap:10px;flex-wrap:wrap;font-size:13px;padding:14px 0}
+ .recentPics{width:100%;max-width:none}
+ .recent>span:last-child{font-size:12px}
+ .recent b{font-size:15px}
+}
